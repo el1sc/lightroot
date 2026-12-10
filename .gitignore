@@ -1,0 +1,7 @@
+node_modules/
+dist/
+
+# local editor files and secrets
+.vs/
+.env
+*.env

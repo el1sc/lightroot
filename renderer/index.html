@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://objmap-totk.zeldamods.org; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>TotK Launcher</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="titlebar">
+    <span class="titlebar-name">TotK Launcher</span>
+  </div>
+  <nav class="rail" aria-label="Bereiche" id="rail">
+    <button class="rail-item" data-view="home"><span class="rail-glyph" data-glyph="home"></span><span class="rail-label">Start</span></button>
+    <button class="rail-item" data-view="settings"><span class="rail-glyph" data-glyph="settings"></span><span class="rail-label">Einstellungen</span></button>
+    <button class="rail-item" data-view="mods"><span class="rail-glyph" data-glyph="mods"></span><span class="rail-label">Mods</span></button>
+    <button class="rail-item" data-view="saves"><span class="rail-glyph" data-glyph="saves"></span><span class="rail-label">Spielstände</span></button>
+    <button class="rail-item" data-view="map"><span class="rail-glyph" data-glyph="map"></span><span class="rail-label">Karte</span></button>
+    <button class="rail-item" data-view="build"><span class="rail-glyph" data-glyph="build"></span><span class="rail-label">Build</span></button>
+    <div class="rail-foot" id="rail-status" aria-live="polite"></div>
+    <div class="rail-lang" id="rail-lang" role="group" aria-label="Sprache / Language"></div>
+  </nav>
+  <main id="view" tabindex="-1"></main>
+  <div id="toasts" aria-live="polite"></div>
+  <div id="dropzone" class="dropzone" aria-hidden="true"></div>
+  <script src="i18n.js"></script>
+  <script src="glyphs.js"></script>
+  <script src="presets.js"></script>
+  <script src="mapview.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

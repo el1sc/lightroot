@@ -1,0 +1,51 @@
+{
+  "name": "totk-launcher",
+  "productName": "TotK Launcher",
+  "version": "1.2.1",
+  "description": "Launcher for TotK Recomp: play, every setting, mods, saves across game versions, map stamps, build and updates",
+  "main": "main.js",
+  "private": true,
+  "author": "eliyc",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/run-tests.js",
+    "schema": "py -3 tools/gen-schema.py ../_ref/totk-pc-recomp",
+    "dist": "electron-builder --win dir portable --x64"
+  },
+  "devDependencies": {
+    "electron": "33.4.11",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "eliyc.totk-launcher",
+    "productName": "TotK Launcher",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "lib/**/*",
+      "renderer/**/*",
+      "licenses/**/*",
+      "build/icon.png",
+      "package.json"
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        "dir",
+        "portable"
+      ]
+    },
+    "portable": {
+      "artifactName": "TotK-Launcher-${version}-portable.exe"
+    },
+    "extraFiles": [
+      {
+        "from": "licenses",
+        "to": "licenses"
+      }
+    ]
+  }
+}

@@ -1,0 +1,4648 @@
+{
+ "lang": "de",
+ "source": {
+  "repo": "valentderah/totk-pc-recomp",
+  "version": "0.5.2",
+  "commit": "a08476d"
+ },
+ "texts": {
+  "on": "Ein",
+  "off": "Aus",
+  "auto": "Automatisch",
+  "default_mark": "Standard",
+  "after_restart": "nach Neustart",
+  "adv_warning": "Diese Einstellungen dienen Tests und der Fehlersuche. Ändere sie nur, wenn du weißt, warum.",
+  "title": "Einstellungen"
+ },
+ "tabs": [
+  {
+   "id": "screen",
+   "label": "Bild",
+   "items": [
+    {
+     "type": "setting",
+     "key": "fullscreen"
+    },
+    {
+     "type": "setting",
+     "key": "window_size"
+    },
+    {
+     "type": "setting",
+     "key": "vk_present"
+    },
+    {
+     "type": "setting",
+     "key": "gpu_index"
+    },
+    {
+     "type": "setting",
+     "key": "perf_overlay"
+    },
+    {
+     "type": "group",
+     "label": "Bild"
+    },
+    {
+     "type": "setting",
+     "key": "output_res"
+    },
+    {
+     "type": "setting",
+     "key": "hud_width"
+    },
+    {
+     "type": "setting",
+     "key": "render_scale"
+    },
+    {
+     "type": "setting",
+     "key": "dynamic_res"
+    },
+    {
+     "type": "setting",
+     "key": "shadow_res"
+    },
+    {
+     "type": "setting",
+     "key": "upscaler"
+    },
+    {
+     "type": "setting",
+     "key": "sharpness"
+    },
+    {
+     "type": "setting",
+     "key": "aspect"
+    },
+    {
+     "type": "setting",
+     "key": "movie_aspect"
+    },
+    {
+     "type": "setting",
+     "key": "fov"
+    },
+    {
+     "type": "setting",
+     "key": "vert_plus"
+    },
+    {
+     "type": "setting",
+     "key": "aniso"
+    },
+    {
+     "type": "setting",
+     "key": "shadow_scale"
+    },
+    {
+     "type": "setting",
+     "key": "shadow_range"
+    },
+    {
+     "type": "setting",
+     "key": "grass_range"
+    },
+    {
+     "type": "setting",
+     "key": "lod_steady"
+    },
+    {
+     "type": "setting",
+     "key": "pcss"
+    },
+    {
+     "type": "setting",
+     "key": "contact_shadows"
+    },
+    {
+     "type": "setting",
+     "key": "scene_upscaler"
+    },
+    {
+     "type": "setting",
+     "key": "dlss"
+    },
+    {
+     "type": "setting",
+     "key": "fsr_sharpness"
+    },
+    {
+     "type": "setting",
+     "key": "dlss_preset"
+    },
+    {
+     "type": "setting",
+     "key": "dlss_char_mask"
+    },
+    {
+     "type": "setting",
+     "key": "dlss_fixed_exposure"
+    },
+    {
+     "type": "setting",
+     "key": "dlaa_effects_after"
+    },
+    {
+     "type": "setting",
+     "key": "reflex"
+    },
+    {
+     "type": "setting",
+     "key": "fxaa"
+    },
+    {
+     "type": "group",
+     "label": "Farbe"
+    },
+    {
+     "type": "setting",
+     "key": "color_preset"
+    },
+    {
+     "type": "setting",
+     "key": "color_brightness"
+    },
+    {
+     "type": "setting",
+     "key": "color_contrast"
+    },
+    {
+     "type": "setting",
+     "key": "color_saturation"
+    },
+    {
+     "type": "setting",
+     "key": "color_gamma"
+    },
+    {
+     "type": "group",
+     "label": "HDR"
+    },
+    {
+     "type": "setting",
+     "key": "hdr"
+    },
+    {
+     "type": "setting",
+     "key": "hdr_peak_nits"
+    },
+    {
+     "type": "setting",
+     "key": "hdr_game_nits"
+    },
+    {
+     "type": "setting",
+     "key": "hdr_ui_nits"
+    },
+    {
+     "type": "setting",
+     "key": "hdr_hue"
+    }
+   ]
+  },
+  {
+   "id": "game",
+   "label": "Spiel",
+   "items": [
+    {
+     "type": "setting",
+     "key": "fps_limit"
+    },
+    {
+     "type": "setting",
+     "key": "frame_gen"
+    },
+    {
+     "type": "setting",
+     "key": "frame_queue"
+    },
+    {
+     "type": "setting",
+     "key": "lang"
+    },
+    {
+     "type": "setting",
+     "key": "operation_mode"
+    },
+    {
+     "type": "setting",
+     "key": "assume_focus"
+    }
+   ]
+  },
+  {
+   "id": "sound",
+   "label": "Ton",
+   "items": [
+    {
+     "type": "setting",
+     "key": "volume"
+    },
+    {
+     "type": "setting",
+     "key": "volume_music"
+    },
+    {
+     "type": "setting",
+     "key": "volume_sfx"
+    },
+    {
+     "type": "setting",
+     "key": "volume_voice"
+    },
+    {
+     "type": "setting",
+     "key": "audio_channels"
+    },
+    {
+     "type": "setting",
+     "key": "audio_device"
+    }
+   ]
+  },
+  {
+   "id": "controls",
+   "label": "Steuerung",
+   "items": [
+    {
+     "type": "setting",
+     "key": "pad_layout"
+    },
+    {
+     "type": "setting",
+     "key": "prompts"
+    },
+    {
+     "type": "setting",
+     "key": "motion"
+    },
+    {
+     "type": "setting",
+     "key": "gyro_calibration"
+    },
+    {
+     "type": "setting",
+     "key": "gyro_auto_bias"
+    },
+    {
+     "type": "setting",
+     "key": "rumble_strength"
+    },
+    {
+     "type": "setting",
+     "key": "rumble_curve"
+    },
+    {
+     "type": "setting",
+     "key": "rumble_triggers"
+    },
+    {
+     "type": "setting",
+     "key": "mouse_mode"
+    },
+    {
+     "type": "setting",
+     "key": "mouse_sens"
+    },
+    {
+     "type": "setting",
+     "key": "menu_cursor"
+    },
+    {
+     "type": "setting",
+     "key": "map_click"
+    },
+    {
+     "type": "setting",
+     "key": "dialogue_click"
+    },
+    {
+     "type": "setting",
+     "key": "pointer_image"
+    },
+    {
+     "type": "setting",
+     "key": "quicksave"
+    },
+    {
+     "type": "setting",
+     "key": "walk_key"
+    },
+    {
+     "type": "setting",
+     "key": "walk_scale"
+    },
+    {
+     "type": "setting",
+     "key": "freecam_patch"
+    },
+    {
+     "type": "setting",
+     "key": "freecam_pad"
+    },
+    {
+     "type": "group",
+     "label": "Gameplay-Anpassungen"
+    },
+    {
+     "type": "setting",
+     "key": "gameplay_tweaks_enabled"
+    },
+    {
+     "type": "setting",
+     "key": "gameplay_ultrahand_rotate"
+    },
+    {
+     "type": "setting",
+     "key": "gameplay_ultrahand_c_axis"
+    },
+    {
+     "type": "setting",
+     "key": "gameplay_rotation_sensitivity"
+    },
+    {
+     "type": "setting",
+     "key": "gameplay_ultrahand_distance"
+    },
+    {
+     "type": "setting",
+     "key": "gameplay_distance_sensitivity"
+    },
+    {
+     "type": "setting",
+     "key": "gameplay_weapon_wheel"
+    },
+    {
+     "type": "setting",
+     "key": "gameplay_weapon_sensitivity"
+    },
+    {
+     "type": "setting",
+     "key": "gameplay_item_wheel"
+    },
+    {
+     "type": "setting",
+     "key": "gameplay_item_sensitivity"
+    },
+    {
+     "type": "setting",
+     "key": "gameplay_item_ad"
+    },
+    {
+     "type": "setting",
+     "key": "gameplay_map_zoom"
+    },
+    {
+     "type": "setting",
+     "key": "gameplay_map_zoom_sensitivity"
+    },
+    {
+     "type": "group",
+     "label": "Analogsticks"
+    },
+    {
+     "type": "setting",
+     "key": "lstick_deadzone"
+    },
+    {
+     "type": "setting",
+     "key": "rstick_deadzone"
+    },
+    {
+     "type": "setting",
+     "key": "stick_sens"
+    }
+   ]
+  },
+  {
+   "id": "menu",
+   "label": "Menü",
+   "items": [
+    {
+     "type": "setting",
+     "key": "menu_lang"
+    },
+    {
+     "type": "setting",
+     "key": "discord_rpc"
+    }
+   ]
+  },
+  {
+   "id": "mods",
+   "label": "Mods",
+   "items": [
+    {
+     "type": "group",
+     "label": "Im Port enthalten"
+    },
+    {
+     "type": "setting",
+     "key": "realtime"
+    },
+    {
+     "type": "setting",
+     "key": "cloth_realtime"
+    },
+    {
+     "type": "setting",
+     "key": "highfps_fix"
+    },
+    {
+     "type": "setting",
+     "key": "climb_fix"
+    }
+   ]
+  },
+  {
+   "id": "advanced",
+   "label": "Erweitert",
+   "items": [
+    {
+     "type": "group",
+     "label": "Zeitplanung"
+    },
+    {
+     "type": "setting",
+     "key": "async_preempt"
+    },
+    {
+     "type": "setting",
+     "key": "host_checkpoint"
+    },
+    {
+     "type": "setting",
+     "key": "sync_ahead"
+    },
+    {
+     "type": "setting",
+     "key": "replay_async"
+    },
+    {
+     "type": "setting",
+     "key": "replay_workers"
+    },
+    {
+     "type": "setting",
+     "key": "timer_1ms"
+    },
+    {
+     "type": "group",
+     "label": "Shader und Pipelines"
+    },
+    {
+     "type": "setting",
+     "key": "pipe_wait"
+    },
+    {
+     "type": "setting",
+     "key": "pipe_skip"
+    },
+    {
+     "type": "setting",
+     "key": "lib_prebuild"
+    },
+    {
+     "type": "setting",
+     "key": "lib_prebuild_threads"
+    },
+    {
+     "type": "setting",
+     "key": "pipe_prebuild"
+    },
+    {
+     "type": "setting",
+     "key": "prewarm_xlate"
+    },
+    {
+     "type": "setting",
+     "key": "gpl"
+    },
+    {
+     "type": "group",
+     "label": "Texturen und Speicher"
+    },
+    {
+     "type": "setting",
+     "key": "astc"
+    },
+    {
+     "type": "setting",
+     "key": "memory"
+    },
+    {
+     "type": "setting",
+     "key": "tex_alias"
+    },
+    {
+     "type": "setting",
+     "key": "tex_vram_pressure"
+    },
+    {
+     "type": "setting",
+     "key": "astc_bc"
+    },
+    {
+     "type": "group",
+     "label": "Render-Korrekturen"
+    },
+    {
+     "type": "setting",
+     "key": "lod_guard"
+    },
+    {
+     "type": "setting",
+     "key": "fix_c0"
+    },
+    {
+     "type": "setting",
+     "key": "fix_zero"
+    },
+    {
+     "type": "setting",
+     "key": "bind_skip"
+    },
+    {
+     "type": "setting",
+     "key": "shader_memo"
+    },
+    {
+     "type": "setting",
+     "key": "pipe_memo"
+    },
+    {
+     "type": "setting",
+     "key": "tex_memo"
+    },
+    {
+     "type": "setting",
+     "key": "desc_template"
+    },
+    {
+     "type": "setting",
+     "key": "push_skip"
+    },
+    {
+     "type": "setting",
+     "key": "split_draws"
+    },
+    {
+     "type": "group",
+     "label": "Vulkan"
+    },
+    {
+     "type": "setting",
+     "key": "vk_validation"
+    },
+    {
+     "type": "setting",
+     "key": "vk_dyn_vertex"
+    },
+    {
+     "type": "setting",
+     "key": "vk_dyn_a2c"
+    },
+    {
+     "type": "setting",
+     "key": "vk_subgroup_pin"
+    },
+    {
+     "type": "group",
+     "label": "Diagnose"
+    },
+    {
+     "type": "setting",
+     "key": "trace"
+    },
+    {
+     "type": "setting",
+     "key": "flight"
+    },
+    {
+     "type": "setting",
+     "key": "flight_spike_ms"
+    },
+    {
+     "type": "setting",
+     "key": "pass_crumbs"
+    },
+    {
+     "type": "setting",
+     "key": "input_record"
+    }
+   ]
+  }
+ ],
+ "iniSections": [
+  {
+   "name": "frame rate",
+   "keys": [
+    "fps_limit",
+    "fps60",
+    "frame_queue",
+    "frame_gen",
+    "realtime",
+    "cloth_realtime",
+    "highfps_fix",
+    "climb_fix",
+    "audio",
+    "audio_drain_fix",
+    "shutter_fix",
+    "lightning_fix"
+   ]
+  },
+  {
+   "name": "performance",
+   "keys": [
+    "async_preempt",
+    "host_checkpoint",
+    "ap_first_us",
+    "replay_async",
+    "replay_queue_pool_fini",
+    "replay_queue_write_texels",
+    "replay_workers",
+    "free_cores",
+    "timer_1ms",
+    "sync_ahead",
+    "shadow",
+    "shadow_defer",
+    "pipe_wait",
+    "pipe_skip",
+    "lib_prebuild",
+    "lib_prebuild_threads",
+    "barrier_merge",
+    "pipe_prebuild",
+    "prewarm_xlate",
+    "gpl",
+    "astc",
+    "astc_bc",
+    "memory",
+    "tex_alias",
+    "zstd_native",
+    "zstd_check",
+    "optref_guard",
+    "ability_guard",
+    "report_guard",
+    "autobuild_guard",
+    "lod_guard",
+    "fix_c0",
+    "fix_zero",
+    "demote",
+    "bind_skip",
+    "shader_memo",
+    "pipe_memo",
+    "tex_memo",
+    "desc_template",
+    "push_skip",
+    "vb_used",
+    "memx",
+    "bind_inc",
+    "split_draws",
+    "split_us",
+    "vk_validation",
+    "vk_recorder",
+    "vk_dyn_vertex",
+    "vk_dyn_a2c",
+    "vk_subgroup_pin",
+    "null_attach"
+   ]
+  },
+  {
+   "name": "display",
+   "keys": [
+    "device_profile",
+    "vk_present",
+    "window_size",
+    "fullscreen",
+    "assume_focus",
+    "perf_overlay",
+    "gpu_index",
+    "gpu_name",
+    "output_res",
+    "hud_width",
+    "render_scale",
+    "dynamic_res",
+    "upscaler",
+    "sharpness",
+    "aspect",
+    "movie_aspect",
+    "fov",
+    "vert_plus",
+    "aniso",
+    "color_preset",
+    "color_brightness",
+    "color_contrast",
+    "color_saturation",
+    "color_gamma",
+    "shadow_res",
+    "shadow_scale",
+    "shadow_range",
+    "grass_range",
+    "lod_steady",
+    "contact_shadows",
+    "pcss",
+    "scene_upscaler",
+    "dlaa",
+    "dlss",
+    "fsr_sharpness",
+    "dlss_preset",
+    "dlaa_objmv",
+    "dlss_char_mask",
+    "dlss_fixed_exposure",
+    "dlaa_effects_after",
+    "reflex",
+    "fxaa",
+    "hdr",
+    "hdr_peak_nits",
+    "hdr_game_nits",
+    "hdr_ui_nits",
+    "hdr_hue"
+   ]
+  },
+  {
+   "name": "language",
+   "keys": [
+    "locale",
+    "lang",
+    "operation_mode",
+    "menu_lang"
+   ]
+  },
+  {
+   "name": "discord",
+   "keys": [
+    "discord_rpc",
+    "discord_app_id",
+    "discord_image"
+   ]
+  },
+  {
+   "name": "audio",
+   "keys": [
+    "audio_prefill_ms",
+    "volume",
+    "volume_music",
+    "volume_sfx",
+    "volume_voice",
+    "audio_channels",
+    "audio_device"
+   ]
+  },
+  {
+   "name": "input",
+   "keys": [
+    "motion",
+    "gyro_calibration",
+    "gyro_auto_bias",
+    "gyro_bias_x",
+    "gyro_bias_y",
+    "gyro_bias_z",
+    "gyro_bias_pad",
+    "rumble",
+    "rumble_strength",
+    "rumble_curve",
+    "rumble_triggers",
+    "pad_layout",
+    "pad_background",
+    "prompts",
+    "stick_deadzone",
+    "stick_sens",
+    "lstick_deadzone",
+    "rstick_deadzone",
+    "mouse_mode",
+    "menu_cursor",
+    "map_click",
+    "dialogue_click",
+    "pointer_image",
+    "quicksave",
+    "quicksave_key",
+    "quickload_key",
+    "mouse_sens",
+    "mouse_aim_scale",
+    "walk_key",
+    "walk_scale",
+    "freecam_patch",
+    "freecam_pad",
+    "freecam_key",
+    "input_record"
+   ]
+  },
+  {
+   "name": "mods",
+   "keys": [
+    "mods_dir",
+    "mods_order",
+    "mods_disabled",
+    "mods_no_code",
+    "mods_rebuild",
+    "mods_without_code",
+    "restbl_cache",
+    "tex_heap_extra_mb"
+   ]
+  },
+  {
+   "name": "files",
+   "keys": [
+    "romfs_mods",
+    "shared_fonts"
+   ]
+  },
+  {
+   "name": "gameplay tweaks",
+   "keys": [
+    "gameplay_tweaks_enabled",
+    "gameplay_ultrahand_rotate",
+    "gameplay_ultrahand_c_axis",
+    "gameplay_ultrahand_distance",
+    "gameplay_weapon_wheel",
+    "gameplay_weapon_sensitivity",
+    "gameplay_item_wheel",
+    "gameplay_item_ad",
+    "gameplay_map_zoom",
+    "gameplay_map_zoom_sensitivity",
+    "gameplay_rotation_sensitivity",
+    "gameplay_distance_sensitivity",
+    "gameplay_item_sensitivity"
+   ]
+  },
+  {
+   "name": "cheats",
+   "keys": [
+    "cheat_0123abcd"
+   ]
+  },
+  {
+   "name": "diagnostics",
+   "keys": [
+    "console",
+    "trace",
+    "flight",
+    "flight_spike_ms",
+    "pass_crumbs",
+    "addr_report",
+    "wb_fence_limit"
+   ]
+  }
+ ],
+ "settings": {
+  "fullscreen": {
+   "key": "fullscreen",
+   "group": null,
+   "label": "Vollbild",
+   "kind": "toggle",
+   "desc": "Das Spiel füllt den Bildschirm; F11 schaltet um.",
+   "inverted": false,
+   "tab": "screen",
+   "default": "0",
+   "live": true,
+   "section": "display",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": ""
+  },
+  "window_size": {
+   "key": "window_size",
+   "group": null,
+   "label": "Fenstergröße",
+   "kind": "choice",
+   "desc": "Größe des Spielfensters außerhalb des Vollbilds.",
+   "tab": "screen",
+   "default": "1920x1080",
+   "live": true,
+   "section": "display",
+   "options": [
+    {
+     "value": "1280x720",
+     "label": "1280 × 720"
+    },
+    {
+     "value": "1600x900",
+     "label": "1600 × 900"
+    },
+    {
+     "value": "1920x1080",
+     "label": "1920 × 1080"
+    },
+    {
+     "value": "2560x1440",
+     "label": "2560 × 1440"
+    },
+    {
+     "value": "3840x2160",
+     "label": "3840 × 2160"
+    }
+   ],
+   "descEn": "Window client area in screen pixels (640x360 to 7680x4320), and borderless fullscreen. Windows display scaling does not apply: at 150% scale, 1920x1080 covers the area 1280x720 covers at 100%. F11 switches fullscreen and saves it here. Changes while the game runs take effect at once."
+  },
+  "vk_present": {
+   "key": "vk_present",
+   "group": null,
+   "label": "Bildausgabe",
+   "kind": "choice",
+   "desc": "Wie fertige Bilder auf den Bildschirm gelangen.",
+   "tab": "screen",
+   "default": "mailbox",
+   "live": true,
+   "section": "display",
+   "options": [
+    {
+     "value": "mailbox",
+     "label": "Mailbox"
+    },
+    {
+     "value": "fifo",
+     "label": "VSync"
+    },
+    {
+     "value": "immediate",
+     "label": "Sofort"
+    }
+   ],
+   "descEn": "Presentation mode: mailbox (default when the driver offers it, vsync otherwise), fifo (vsync) or immediate."
+  },
+  "gpu_index": {
+   "key": "gpu_index",
+   "group": null,
+   "label": "Grafikkarte",
+   "kind": "choice",
+   "desc": "Das Vulkan-Gerät, das das Spiel zeichnet.",
+   "tab": "screen",
+   "default": "",
+   "live": false,
+   "section": "display",
+   "options": [
+    {
+     "value": "",
+     "label": "Automatisch"
+    },
+    {
+     "value": "0",
+     "label": "Vulkan-Gerät 0"
+    },
+    {
+     "value": "1",
+     "label": "Vulkan-Gerät 1"
+    },
+    {
+     "value": "2",
+     "label": "Vulkan-Gerät 2"
+    },
+    {
+     "value": "3",
+     "label": "Vulkan-Gerät 3"
+    }
+   ],
+   "descEn": "Which GPU to use: its index in the log, or part of its name. Default: the first discrete GPU with Vulkan 1.3."
+  },
+  "perf_overlay": {
+   "key": "perf_overlay",
+   "group": null,
+   "label": "Leistungsanzeige",
+   "kind": "choice",
+   "desc": "Bildrate oben rechts. Voll zeigt zusätzlich Bildzeiten mit Grafik, CPU-, GPU- und Speicherlast, Temperaturen und die Wartezeiten des Render-Threads. F10 wechselt die Modi.",
+   "tab": "screen",
+   "default": "off",
+   "live": true,
+   "section": "display",
+   "options": [
+    {
+     "value": "off",
+     "label": "Aus"
+    },
+    {
+     "value": "fps",
+     "label": "FPS"
+    },
+    {
+     "value": "full",
+     "label": "Voll"
+    }
+   ],
+   "descEn": "Performance overlay in the top right corner: off, fps, or full (frame rate, mean and longest frame time). F10 cycles the modes in game, as do both stick clicks (L3 + R3) on a controller."
+  },
+  "output_res": {
+   "key": "output_res",
+   "group": "Bild",
+   "label": "Spielauflösung",
+   "kind": "choice",
+   "desc": "Die Größe, in der das Spiel Bild und Oberfläche zeichnet. Über 1920 x 1080 braucht das Spiel mehr Videospeicher und GPU-Zeit. Ein breiteres Format (21:9) erweitert das Sichtfeld der Kamera und rückt das HUD in die Bildschirmecken; ein höheres (16:10, Steam Deck) rückt es an den oberen und unteren Rand.",
+   "tab": "screen",
+   "default": "1920x1080",
+   "live": false,
+   "section": "display",
+   "options": [
+    {
+     "value": "1280x720",
+     "label": "1280 × 720"
+    },
+    {
+     "value": "1600x900",
+     "label": "1600 × 900"
+    },
+    {
+     "value": "1920x1080",
+     "label": "1920 × 1080"
+    },
+    {
+     "value": "2560x1440",
+     "label": "2560 × 1440"
+    },
+    {
+     "value": "3200x1800",
+     "label": "3200 × 1800"
+    },
+    {
+     "value": "3840x2160",
+     "label": "3840 × 2160"
+    },
+    {
+     "value": "2560x1080",
+     "label": "2560 × 1080"
+    },
+    {
+     "value": "3440x1440",
+     "label": "3440 × 1440"
+    },
+    {
+     "value": "3840x1600",
+     "label": "3840 × 1600"
+    },
+    {
+     "value": "5120x2160",
+     "label": "5120 × 2160"
+    },
+    {
+     "value": "3840x1080",
+     "label": "3840 × 1080"
+    },
+    {
+     "value": "5120x1440",
+     "label": "5120 × 1440"
+    },
+    {
+     "value": "7680x2160",
+     "label": "7680 × 2160"
+    },
+    {
+     "value": "1280x800",
+     "label": "1280 × 800"
+    },
+    {
+     "value": "1680x1050",
+     "label": "1680 × 1050"
+    },
+    {
+     "value": "1920x1200",
+     "label": "1920 × 1200"
+    },
+    {
+     "value": "2560x1600",
+     "label": "2560 × 1600"
+    },
+    {
+     "value": "1920x1280",
+     "label": "1920 × 1280"
+    },
+    {
+     "value": "2160x1440",
+     "label": "2160 × 1440"
+    },
+    {
+     "value": "2256x1504",
+     "label": "2256 × 1504"
+    },
+    {
+     "value": "2880x1920",
+     "label": "2880 × 1920"
+    },
+    {
+     "value": "3000x2000",
+     "label": "3000 × 2000"
+    },
+    {
+     "value": "1440x1080",
+     "label": "1440 × 1080"
+    },
+    {
+     "value": "1600x1200",
+     "label": "1600 × 1200"
+    },
+    {
+     "value": "2048x1536",
+     "label": "2048 × 1536"
+    },
+    {
+     "value": "2732x2048",
+     "label": "2732 × 2048"
+    },
+    {
+     "value": "2340x1080",
+     "label": "2340 × 1080"
+    },
+    {
+     "value": "3120x1440",
+     "label": "3120 × 1440"
+    },
+    {
+     "value": "2400x1080",
+     "label": "2400 × 1080"
+    },
+    {
+     "value": "3200x1440",
+     "label": "3200 × 1440"
+    }
+   ],
+   "descEn": "Game resolution: the size the game draws its picture and interface in (1280x720 to 7680x4320). Above 1920x1080 the game's texture heap and memory pool grow with it. Another shape than 16:9, such as 3440x1440 on a 21:9 monitor or the Steam Deck's 1280x800 (16:10), gives the camera's view that shape and lays the HUD out for it. Any shape from 4:3 to 32:9 works: 21:9 monitors (2560x1080, 3440x1440, 3840x1600, 5120x2160), 32:9 ones (3840x1080, 5120x1440, 7680x2160; hud_width below keeps the HUD in the middle), 16:10 and 3:2 screens, 4:3 (1440x1080, 2048x1536 on an iPad) and phone screens streamed to (2340x1080 or 3120x1440 at 19.5:9, 2400x1080 at 20:9). The installer makes the UI layout for the shapes of the connected displays and of this setting; at a shape it has none for, the game draws the largest 16:9 size that fits inside it with bars and makes the layout in the background for the next start (a source build: make it with tools/make_romfs_patches.py --aspect WxH). With vert_plus = 1 a shape narrower than 16:9 keeps the width of the 16:9 view and shows more above and below. Portrait shapes and shapes outside 4:3..32:9 draw 16:9 with bars. Read at start. Default: 1920x1080, or on a primary display of 21:9, 32:9, 16:10, 3:2 or 4:3 the smallest size of that shape at least 1080 high that fits the display (1920x1280 on a 3:2 laptop, 2560x1080 on a 21:9 monitor), so the picture fills the screen without black bars, with prompts = xbox or pc too (on an install by an older setup, which built the Xbox prompts for 16:9 only, prompts = xbox keeps 1920x1080)."
+  },
+  "hud_width": {
+   "key": "hud_width",
+   "group": "Bild",
+   "label": "HUD-Breite",
+   "kind": "choice",
+   "desc": "Auf einem Bildschirm breiter als 16:9: wie weit linke und rechte Seite des HUD auseinanderliegen. Volle Breite rückt sie an die Bildschirmränder; 21:9 oder 16:9 hält das HUD in der Mitte des Bildschirms in diesem Format. Ein fehlendes Layout wird im Hintergrund erstellt und nach einem Neustart verwendet.",
+   "tab": "screen",
+   "default": "full",
+   "live": false,
+   "section": "display",
+   "options": [
+    {
+     "value": "full",
+     "label": "Volle Breite"
+    },
+    {
+     "value": "21:9",
+     "label": "21:9"
+    },
+    {
+     "value": "16:9",
+     "label": "16:9"
+    }
+   ],
+   "descEn": "HUD width on a game resolution wider than 16:9: full, the default, puts the HUD at the screen's left and right edges; 21:9 keeps it within the middle 21:9 of the screen and 16:9 within the middle 16:9 (the game's own HUD), so the corners of a 32:9 screen stay clear. A cap not narrower than the screen is the same as full, and a 16:9 or taller screen ignores it. The installer's Shapes step prepares only the selected cap for the shapes of connected displays and output_res, with the selected button prompts. full creates no capped layouts. After changing this setting, prepare a missing layout in the Screen tab or rerun setup, then restart. A missing capped folder keeps the full HUD.",
+   "safety": "Safe"
+  },
+  "render_scale": {
+   "key": "render_scale",
+   "group": "Bild",
+   "label": "3D-Renderskalierung",
+   "kind": "choice",
+   "desc": "Größe der 3D-Szene im Verhältnis zur Spielauflösung; das FSR des Spiels skaliert sie auf diese Größe. Über 100 % glättet Kanten (Supersampling), kostet aber viel GPU-Leistung.",
+   "tab": "screen",
+   "default": "game",
+   "live": false,
+   "section": "display",
+   "options": [
+    {
+     "value": "game",
+     "label": "Spiel (83 %)"
+    },
+    {
+     "value": "50",
+     "label": "50 %"
+    },
+    {
+     "value": "67",
+     "label": "67 %"
+    },
+    {
+     "value": "75",
+     "label": "75 %"
+    },
+    {
+     "value": "100",
+     "label": "100 %"
+    },
+    {
+     "value": "125",
+     "label": "125 %"
+    },
+    {
+     "value": "150",
+     "label": "150 %"
+    },
+    {
+     "value": "200",
+     "label": "200 %"
+    }
+   ],
+   "descEn": "3D render scale: the scene's size relative to the game resolution, game (5/6, the game's own 1600x900 at 1080p) or a percentage (25 to 400); above 100 supersamples the scene (anti-aliasing). The scene stays within 8192 pixels a side and within a texture heap under 2 GiB (8192x2304 at most on a 5120x1440 output); the log says when it is smaller. Read at start."
+  },
+  "dynamic_res": {
+   "key": "dynamic_res",
+   "group": "Bild",
+   "label": "Dynamische Auflösung",
+   "kind": "toggle",
+   "desc": "Lässt das Spiel die 3D-Szene verkleinern (auf 90 oder 80 %). Es entscheidet nach einer für die Switch gemachten Schätzung, die deine GPU nicht berücksichtigt, daher sinkt sie bei weiten Szenen selbst auf einem schnellen PC. Aus behält die Renderskalierung.",
+   "inverted": false,
+   "tab": "screen",
+   "default": "1",
+   "live": true,
+   "section": "display",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Dynamic resolution: 1 lets the game lower the scene to 90 or 80 % of that size, 0 keeps it at 100 %. The game decides by a cost estimate made for the Switch, which grows with the scene's width and ignores how fast your GPU is: a scene wider than about 3000 pixels can drop to 80 % on any GPU. 1 is the default. 1.1.0, 1.2.1 and 1.4.3. Changes in the menu take effect at once. While FSR upscales the scene (scene_upscaler = fsr3 or fsr4) it stays at 100 %."
+  },
+  "shadow_res": {
+   "key": "shadow_res",
+   "group": "Bild",
+   "label": "Größe der Schattenkarte",
+   "kind": "choice",
+   "desc": "Größe der Schattenkarte der Sonne. Die Größe des Spiels ändert sich mit der Ansicht, bis etwa 400 nahe am Boden, daher wirken Blätterschatten klotzig und springen; eine feste Größe hält sie ruhig und schärfer. Über 1024 kosten die Schatten mehr GPU-Zeit und Videospeicher.",
+   "tab": "screen",
+   "default": "game",
+   "live": false,
+   "section": "display",
+   "options": [
+    {
+     "value": "game",
+     "label": "Spiel (wechselnd)"
+    },
+    {
+     "value": "256",
+     "label": "256"
+    },
+    {
+     "value": "512",
+     "label": "512"
+    },
+    {
+     "value": "768",
+     "label": "768"
+    },
+    {
+     "value": "1024",
+     "label": "1024"
+    },
+    {
+     "value": "1536",
+     "label": "1536"
+    },
+    {
+     "value": "2048",
+     "label": "2048"
+    }
+   ],
+   "descEn": "Sun shadow map size: game (the game's own, which changes with the view and drops to about 400 near the ground, so leaf shadows look blocky and jump) or a fixed 256, 512, 768, 1024, 1536 or 2048. Above 960 the texture heap grows with it. 256 is coarser than the game's own and is for integrated GPUs short of memory bandwidth. Read at start."
+  },
+  "upscaler": {
+   "key": "upscaler",
+   "group": "Bild",
+   "label": "Skalierung auf das Fenster",
+   "kind": "choice",
+   "desc": "Wie das Bild skaliert wird, wenn das Fenster größer als die Spielauflösung ist. FSR hält Kanten und Details schärfer als bilinear.",
+   "tab": "screen",
+   "default": "fsr",
+   "live": true,
+   "section": "display",
+   "options": [
+    {
+     "value": "fsr",
+     "label": "AMD FSR 1"
+    },
+    {
+     "value": "bilinear",
+     "label": "Bilinear"
+    }
+   ],
+   "descEn": "Scaling to the window when it is larger than the game resolution: fsr (AMD FSR 1) or bilinear, and FSR's sharpening from 0 (off) to 100. Changes while the game runs take effect at once."
+  },
+  "sharpness": {
+   "key": "sharpness",
+   "group": "Bild",
+   "label": "FSR-Schärfe",
+   "kind": "slider",
+   "desc": "Nachschärfen nach der FSR-Skalierung; 0 schaltet es aus.",
+   "min": 0,
+   "max": 100,
+   "step": 5,
+   "fmt": "%.0f %%",
+   "tab": "screen",
+   "default": "80",
+   "live": true,
+   "section": "display",
+   "descEn": ""
+  },
+  "aspect": {
+   "key": "aspect",
+   "group": "Bild",
+   "label": "Bildformat",
+   "kind": "choice",
+   "desc": "Wenn das Fensterformat vom Format der Spielauflösung abweicht (ein 16:9-Bild auf einem 21:9-Bildschirm): Format mit schwarzen Balken beibehalten oder über das Fenster strecken.",
+   "tab": "screen",
+   "default": "fit",
+   "live": true,
+   "section": "display",
+   "options": [
+    {
+     "value": "fit",
+     "label": "Schwarze Balken"
+    },
+    {
+     "value": "stretch",
+     "label": "Strecken"
+    }
+   ],
+   "descEn": "Picture shape when the window's shape differs from the game resolution's (a 16:9 picture in a 21:9 fullscreen window): fit, the default, keeps the shape, with black bars at the sides or above and below, so a 16:9 game in a wider window is no longer stretched as it used to be; stretch fills the window. Changes while the game runs take effect at once."
+  },
+  "movie_aspect": {
+   "key": "movie_aspect",
+   "group": "Bild",
+   "label": "Videoformat",
+   "kind": "choice",
+   "desc": "Wenn die Spielauflösung nicht 16:9 ist: das eigene Format der Zwischensequenz-Videos mit schwarzen Balken beibehalten oder sie über das ganze Bild strecken. Wirkt ab dem nächsten Video.",
+   "tab": "screen",
+   "default": "keep",
+   "live": true,
+   "section": "display",
+   "options": [
+    {
+     "value": "keep",
+     "label": "Schwarze Balken"
+    },
+    {
+     "value": "stretch",
+     "label": "Strecken"
+    }
+   ],
+   "descEn": "Shape of the pre-rendered movies (16:9) when the game resolution (output_res) is not 16:9: keep, the default, draws them in their own shape with black bars at the sides or above and below; stretch fills the whole picture, as the game does. Read when a movie starts, so a change takes effect at the next movie."
+  },
+  "fov": {
+   "key": "fov",
+   "group": "Bild",
+   "label": "Sichtfeld",
+   "kind": "slider",
+   "desc": "Wie viel von der Welt die Kamera zeigt, in Prozent des Spielwerts. Nur Spielversion 1.4.3.",
+   "min": 70,
+   "max": 140,
+   "step": 5,
+   "fmt": "%.0f %%",
+   "tab": "screen",
+   "default": "100",
+   "live": true,
+   "section": "display",
+   "descEn": "Field of view, in percent of the game's own: 70 to 140, 100 (the default) leaves the camera as it is. Higher shows more of the world around Link. Game versions 1.1.0, 1.2.1 and 1.4.3. Changes while the game runs take effect at once."
+  },
+  "vert_plus": {
+   "key": "vert_plus",
+   "group": "Bild",
+   "label": "16:9-Breite behalten",
+   "kind": "toggle",
+   "desc": "Auf Bildschirmen, die schmaler als 16:9 sind (Steam Deck, 16:10, 4:3), zeigt die Kamera dieselbe Breite der Welt wie bei 16:9 und mehr darüber und darunter. Bei 16:9 oder breiter ohne Wirkung.",
+   "inverted": false,
+   "tab": "screen",
+   "default": "0",
+   "live": true,
+   "section": "display",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Vert+ at a game resolution narrower than 16:9 (16:10, 3:2, 4:3): 1 widens the camera's vertical view so the picture shows as much of the world at the sides as 16:9 does, and more above and below. 0, the default: the game's own vertical view at every shape, so a narrower shape shows less at the sides. No effect at 16:9 or wider. Multiplies with fov. Changes while the game runs take effect at once."
+  },
+  "aniso": {
+   "key": "aniso",
+   "group": "Bild",
+   "label": "Texturfilterung",
+   "kind": "choice",
+   "desc": "Anisotrope Filterung der Oberflächentexturen: Boden, Wege und Wände bleiben im flachen Winkel bis in die Ferne scharf statt zu verschwimmen. Spiel: die Stufe, die das Spiel anfordert, wie auf der Switch.",
+   "tab": "screen",
+   "default": "game",
+   "live": false,
+   "section": "display",
+   "options": [
+    {
+     "value": "game",
+     "label": "Spiel"
+    },
+    {
+     "value": "2",
+     "label": "2x"
+    },
+    {
+     "value": "4",
+     "label": "4x"
+    },
+    {
+     "value": "8",
+     "label": "8x"
+    },
+    {
+     "value": "16",
+     "label": "16x"
+    }
+   ],
+   "descEn": "Anisotropic filtering of surface textures: game (the level the game asks for, as on the Switch) or 2, 4, 8, 16. Keeps ground, roads and walls seen at a shallow angle sharp into the distance. Only filtered, mipmapped textures that tile are raised; shadow maps, data maps and screen-sized buffers keep the game's setting. Read at start."
+  },
+  "shadow_scale": {
+   "key": "shadow_scale",
+   "group": "Bild",
+   "label": "Schattenauflösung",
+   "kind": "choice",
+   "desc": "Zeichnet die Schattenkarten der Sonne je Seite so viel größer als die 960x960 des Spiels: schärfere Schattenkanten und Blätterschatten. Wirkt beim nächsten Start.",
+   "tab": "screen",
+   "default": "1",
+   "live": false,
+   "section": "display",
+   "options": [
+    {
+     "value": "1",
+     "label": "960 (1x)"
+    },
+    {
+     "value": "2",
+     "label": "1920 (2x)"
+    },
+    {
+     "value": "3",
+     "label": "2880 (3x)"
+    },
+    {
+     "value": "4",
+     "label": "3840 (4x)"
+    }
+   ],
+   "descEn": "Shadow map resolution: the game's sun cascades are 960x960 (and its static shadow maps 1440 and 720) whatever the game resolution; 2 to 4 draws them that many times larger on each side, for sharper shadows. 1 = the game's. The game's shadow edge filter is narrowed by the same factor (translator patch 0011), so close shadow edges don't look doubled. Read at start."
+  },
+  "shadow_range": {
+   "key": "shadow_range",
+   "group": "Bild",
+   "label": "Reichweite der Schattenkaskaden",
+   "kind": "choice",
+   "desc": "Verschiebt die Stufen, ab denen Schatten weicher werden (im Spiel 20, 40, 80 und 160 m), weiter weg. Verteilt die Schattenkarte auf mehr Boden: Schattenauflösung mit erhöhen. Wirkt beim nächsten Start.",
+   "tab": "screen",
+   "default": "100",
+   "live": false,
+   "section": "display",
+   "options": [
+    {
+     "value": "100",
+     "label": "160 m (1x)"
+    },
+    {
+     "value": "150",
+     "label": "240 m (1.5x)"
+    },
+    {
+     "value": "200",
+     "label": "320 m (2x)"
+    },
+    {
+     "value": "300",
+     "label": "480 m (3x)"
+    }
+   ],
+   "descEn": "Sun shadow cascade range in percent of the game's (its cascades end at 20, 40, 80 and 160 m), 50 to 400: higher moves the steps where shadows turn softer further away, and spreads the shadow map over more ground. Read at start."
+  },
+  "grass_range": {
+   "key": "grass_range",
+   "group": "Bild",
+   "label": "Grasreichweite",
+   "kind": "choice",
+   "desc": "Wie weit um die Kamera herum Gras wächst (im Spiel 62,5 m). Höher hält das Gras auf Wiesen weiter draußen, statt es erst direkt vor dir wachsen zu lassen; niedriger zeichnet weniger davon. Wirkt beim nächsten Start.",
+   "tab": "screen",
+   "default": "100",
+   "live": false,
+   "section": "display",
+   "options": [
+    {
+     "value": "50",
+     "label": "31 m (0.5x)"
+    },
+    {
+     "value": "100",
+     "label": "62 m (1x)"
+    },
+    {
+     "value": "150",
+     "label": "94 m (1.5x)"
+    },
+    {
+     "value": "200",
+     "label": "125 m (2x)"
+    },
+    {
+     "value": "300",
+     "label": "188 m (3x)"
+    },
+    {
+     "value": "400",
+     "label": "250 m (4x)"
+    }
+   ],
+   "descEn": "How far around the camera grass grows, in percent of the game's (its near grass map covers 62.5 m), 50 to 400. Higher keeps the grass in meadows further out instead of growing it in a short way in front of you, and draws more of it; the grass map's textures grow with it, so its detail per metre stays the game's, and the grass heap grows by about 9 MiB times (percent / 100)^2 - 1. Lower draws less grass. Read at start."
+  },
+  "lod_steady": {
+   "key": "lod_steady",
+   "group": "Bild",
+   "label": "Konstante Details unter Last",
+   "kind": "toggle",
+   "desc": "Überspringt die Vorkehrung des Spiels, Modell- und Texturdetails zu senken, wenn die Bildrate fällt, wie es der Emulator-Mod Disable LOD Quality Reduction tut. Spielversionen 1.1.0, 1.2.1 und 1.4.3. Auf schwachen PCs ausgeschaltet lassen: Dort hält diese Absenkung die Bildrate oben.",
+   "inverted": false,
+   "tab": "screen",
+   "default": "0",
+   "live": false,
+   "section": "display",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Steady detail under load: 1 skips the game's setup for lowering model and texture detail when the frame rate drops, as the emulator mod \"Disable LOD Quality Reduction\" does (set steady); 0 (the default) leaves it. Leave it off on weak PCs, where that drop keeps the frame rate up. Game versions 1.1.0, 1.2.1 and 1.4.3. Read at start."
+  },
+  "pcss": {
+   "key": "pcss",
+   "group": "Bild",
+   "label": "Weiche Schatten",
+   "kind": "slider",
+   "desc": "Sonnenschatten scharf, wo ein Objekt den Boden berührt, und weicher, je weiter der Schatten fällt (PCSS). 0 behält den Filter des Spiels. Wirkt beim nächsten Start.",
+   "min": 0,
+   "max": 200,
+   "step": 10,
+   "fmt": "%.0f %%",
+   "tab": "screen",
+   "default": "0",
+   "live": false,
+   "section": "display",
+   "descEn": "Soft sun shadows (PCSS), percent of the default penumbra width (0 to 200; 0 = the game's own four-tap filter): sharp where an object meets the ground and softer the further its shadow falls. The blur keeps its width on the ground from one shadow cascade to the next, so it does not step up where a farther cascade begins. Done in the translated shaders (translator patches 0010 and 0017), so the shader cache is rebuilt once after an update. Read at start."
+  },
+  "contact_shadows": {
+   "key": "contact_shadows",
+   "group": "Bild",
+   "label": "Kontaktschatten",
+   "kind": "slider",
+   "desc": "Kleine Sonnenschatten, die den Schattenkarten entgehen: an Füßen, unter Steinen, im Gras und in Falten. Nach der Beleuchtung im Bildraum berechnet. Wirkt beim nächsten Start.",
+   "min": 0,
+   "max": 100,
+   "step": 10,
+   "fmt": "%.0f %%",
+   "tab": "screen",
+   "default": "0",
+   "live": false,
+   "section": "display",
+   "descEn": "Screen-space contact shadows, strength in percent (0 = off): after the game lights its scene, each pixel traces a short way toward the sun through the depth buffer and darkens where something close blocks it, adding the small shadows at feet, under stones and in grass that the shadow maps miss. Read at start."
+  },
+  "scene_upscaler": {
+   "key": "scene_upscaler",
+   "group": "Bild",
+   "label": "3D-Szenen-Upscaler",
+   "kind": "choice",
+   "desc": "Ein temporaler Upscaler für die 3D-Szene: glattere Kanten und weniger Flimmern, und in einem Modus unter Nativ zeichnet er die Szene kleiner und skaliert sie hoch, was GPU-Zeit spart. NVIDIA DLSS braucht eine NVIDIA-RTX-GPU und ",
+   "tab": "screen",
+   "default": "off",
+   "live": false,
+   "section": "display",
+   "options": [
+    {
+     "value": "off",
+     "label": "Aus"
+    },
+    {
+     "value": "dlss",
+     "label": "NVIDIA DLSS"
+    },
+    {
+     "value": "fsr3",
+     "label": "AMD FSR 3.1"
+    },
+    {
+     "value": "fsr4",
+     "label": "AMD FSR 4"
+    }
+   ],
+   "descEn": "The temporal upscaler for the 3D scene: off (the game's own scaling and FXAA), dlss (NVIDIA DLSS, on NVIDIA RTX GPUs with the DLSS model from NVIDIA's DLSS SDK next to the executable: Windows nvngx_dlss.dll next to totk.exe; Linux libnvidia-ngx-dlss.so.<version> next to totk, with the NVIDIA driver's libnvidia-ngx.so.1 installed), fsr3 (AMD FSR 3.1 from AMD's FidelityFX SDK, on any GPU) or fsr4 (AMD FSR 4, Windows only, on the Radeon GPUs AMD's FSR SDK libraries offer it for, with amd_fidelityfx_loader_vk.dll and amd_fidelityfx_upscaler_vk.dll next to totk.exe, which the setup downloads; without FSR 4 for the GPU the log says so and the scene upscaler is off). FSR below native (dlss = quality and down) pays where the GPU limits the frame rate: integrated GPUs, weak cards, 4K output; where the CPU limits it, its own GPU and CPU time make the game slower. An engine that cannot run here leaves the game's own scaling in place. The HUD is drawn after it, at the output size, and is not touched. The present's upscaler and sharpness below still scale the game image to the window. Frame generation (frame_gen) interpolates the upscaled picture with fsr3 and fsr4 and stays off with dlss. Read at start. Without this line, dlaa = 1 (the older switch) means dlss."
+  },
+  "dlss": {
+   "key": "dlss",
+   "group": "Bild",
+   "label": "Skalierungsmodus",
+   "kind": "choice",
+   "desc": "Nativ glättet die Kanten der 3D-Szene in voller Auflösung. Qualität, Ausgewogen, Leistung und Ultra-Leistung zeichnen sie mit 67, 58, 50 bzw. 33 %, und der Upscaler (DLSS oder FSR 3.1) skaliert sie hoch, was GPU-Zeit spart; sie ersetzen die 3D-Renderskalierung. Wirkt sofort.",
+   "tab": "screen",
+   "default": "dlaa",
+   "live": true,
+   "section": "display",
+   "options": [
+    {
+     "value": "dlaa",
+     "label": "Nativ"
+    },
+    {
+     "value": "quality",
+     "label": "Qualität"
+    },
+    {
+     "value": "balanced",
+     "label": "Ausgewogen"
+    },
+    {
+     "value": "performance",
+     "label": "Leistung"
+    },
+    {
+     "value": "ultra_performance",
+     "label": "Ultra-Leistung"
+    }
+   ],
+   "descEn": "The upscaling mode of the scene upscaler, DLSS or FSR: dlaa (native: the 3D scene at full size, anti-aliased only), quality, balanced, performance or ultra_performance (the scene at 67, 58, 50 or 33 % of the output, scaled up by the upscaler; these replace render_scale and sharpen texture filtering to match). They apply only while a scene upscaler runs; otherwise the scene follows render_scale. Changes while the game runs take effect at once (1.4.3; 1.2.1 at the next start)."
+  },
+  "fsr_sharpness": {
+   "key": "fsr_sharpness",
+   "group": "Bild",
+   "label": "FSR-Schärfe",
+   "kind": "slider",
+   "desc": "Nachschärfen der 3D-Szene nach AMD FSR 3.1 oder FSR 4; 0 schaltet es aus.",
+   "min": 0,
+   "max": 100,
+   "step": 5,
+   "fmt": "%.0f %%",
+   "tab": "screen",
+   "default": "80",
+   "live": true,
+   "section": "display",
+   "descEn": "FSR's own sharpening of the 3D scene, from 0 (off) to 100. The game's sharpening is part of its FXAA, which FSR replaces, so at 0 FSR's picture is softer than the game's own. Only with scene_upscaler = fsr3 or fsr4. Changes while the game runs take effect at once."
+  },
+  "dlss_preset": {
+   "key": "dlss_preset",
+   "group": "Bild",
+   "label": "DLSS-Modell",
+   "kind": "choice",
+   "desc": "Welches DLSS-Modell läuft. Automatisch folgt der Empfehlung von NVIDIA je Modus: K für DLAA, Qualität und Ausgewogen, M für Leistung, L für Ultra-Leistung. J: etwas weniger Ghosting hinter bewegten Figuren, etwas mehr Flimmern. K: das schärfste Modell in jedem Modus. Wirkt sofort.",
+   "tab": "screen",
+   "default": "default",
+   "live": true,
+   "section": "display",
+   "options": [
+    {
+     "value": "default",
+     "label": "Automatisch"
+    },
+    {
+     "value": "k",
+     "label": "K (schärfstes)"
+    },
+    {
+     "value": "j",
+     "label": "J (weniger Ghosting)"
+    }
+   ],
+   "descEn": "The DLSS model: default (NVIDIA's advice per mode: K for dlaa, quality and balanced, M for performance, L for ultra_performance), k (K in every mode) or j (the other transformer model: slightly less ghosting behind moving characters, a little more flicker). Any other model by its letter, a to m: on slower RTX cards the older model e is cheaper. Changes while the game runs take effect at once (DLSS starts a new history)."
+  },
+  "dlss_char_mask": {
+   "key": "dlss_char_mask",
+   "group": "Bild",
+   "label": "DLSS-Spuren an Figuren",
+   "kind": "choice",
+   "desc": "Verringert die schwachen Spuren hinter bewegten Figuren, Tieren und dem, was sie halten: DLSS nimmt dort weniger aus den vorigen Bildern. Eine stärkere Stufe entfernt mehr von den Spuren und lässt diese Kanten etwas weniger glatt. Wirkt sofort.",
+   "tab": "screen",
+   "default": "65",
+   "live": true,
+   "section": "display",
+   "options": [
+    {
+     "value": "0",
+     "label": "Aus"
+    },
+    {
+     "value": "35",
+     "label": "Leicht"
+    },
+    {
+     "value": "65",
+     "label": "Mittel"
+    },
+    {
+     "value": "100",
+     "label": "Voll"
+    }
+   ],
+   "descEn": "frame before, DLSS is told to favour the current frame by this percentage (0, 35, 65 or 100; 0 off). Higher removes more of the trails and leaves those edges a little less smooth. Changes while the game runs take effect at once."
+  },
+  "dlss_fixed_exposure": {
+   "key": "dlss_fixed_exposure",
+   "group": "Bild",
+   "label": "Feste DLSS-Belichtung",
+   "kind": "toggle",
+   "desc": "DLSS nimmt die Helligkeit des Spielbilds, wie sie ist, statt die Belichtung aus jedem Bild zu schätzen: In dunklen Szenen (Untergrund) werden große neblige Flächen nicht mehr für ein Bild dunkler oder heller, während sich die Kamera bewegt. Aus: DLSS schätzt die Belichtung selbst, wie bisher. Wirkt sofort.",
+   "inverted": false,
+   "tab": "screen",
+   "default": "0",
+   "live": true,
+   "section": "display",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "1: DLSS takes the brightness of the game's picture as it is (exposure 1) instead of estimating the exposure from each frame. In dark scenes (the Depths) the estimate moves with the camera, and large fogged areas turn darker or lighter for a frame. 0, the default: DLSS estimates the exposure itself, as before. Every DLSS mode. Changes while the game runs take effect at once."
+  },
+  "dlaa_effects_after": {
+   "key": "dlaa_effects_after",
+   "group": "Bild",
+   "label": "Partikel nach DLAA",
+   "kind": "toggle",
+   "desc": "Mit DLAA werden Staub und andere Partikel über das bereits von DLSS geglättete Bild gezeichnet, so wie das Spiel sie ohne DLSS zeichnet: Kleine Partikel im Nebel (Schreine) verschwinden nicht mehr und ziehen keine Spuren mehr. Nebel und Wolken gehen weiterhin durch DLSS, sodass ferne Kanten vor dem Himmel sauber bleiben. Aus: DLSS verarbeitet auch die Partikel, wie bisher. Nur im DLAA-Modus; die hochskalierenden DLSS-Modi verarbeiten sie immer. Wirkt sofort.",
+   "inverted": false,
+   "tab": "screen",
+   "default": "0",
+   "live": true,
+   "section": "display",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "With DLAA (dlaa = 1, dlss = dlaa), dust and other particles are drawn over the picture DLSS has already smoothed, as the game draws them without DLSS, so small particles in fog (shrines) no longer vanish or leave trails. The fog layer and the clouds still go through DLSS: drawn over its picture they left a flickering bright outline on distant ridges at night and at dawn. 0: DLSS processes all these effects too, as before (the default until the inventory preview, the scope and water edges are checked on NVIDIA). The upscaling DLSS modes always process them. Changes while the game runs take effect at once."
+  },
+  "reflex": {
+   "key": "reflex",
+   "group": "Bild",
+   "label": "Niedrige Latenz",
+   "kind": "choice",
+   "desc": "Senkt die Systemlatenz. Ein nutzt NVIDIA Reflex (VK_NV_low_latency2); Ein + Boost hält zusätzlich die NVIDIA-GPU-Takte in CPU-begrenzten Szenen hoch. Automatisch nutzt Reflex auf NVIDIA und AMD Anti-Lag 2 (VK_AMD_anti_lag) auf AMD. Gilt nach einem Neustart.",
+   "tab": "screen",
+   "default": "off",
+   "live": false,
+   "section": "display",
+   "options": [
+    {
+     "value": "off",
+     "label": "Aus"
+    },
+    {
+     "value": "auto",
+     "label": "Automatisch"
+    },
+    {
+     "value": "on",
+     "label": "Ein"
+    },
+    {
+     "value": "boost",
+     "label": "Ein + Boost"
+    }
+   ],
+   "descEn": "Low latency: off, auto, on or boost. Reduces system input latency. on and boost enable NVIDIA Reflex (VK_NV_low_latency2); boost also keeps NVIDIA GPU clocks high in CPU-bound scenes. auto enables Reflex, or AMD Anti-Lag 2 (VK_AMD_anti_lag: Mesa RADV, AMD's Windows driver) on a GPU without Reflex. On a GPU with neither the setting does nothing. Frames are held to the frame limit the pacer uses. Read at start.",
+   "safety": "Safe"
+  },
+  "fxaa": {
+   "key": "fxaa",
+   "group": "Bild",
+   "label": "Kantenglättung des Spiels (FXAA)",
+   "kind": "toggle",
+   "desc": "Die FXAA-Kantenglättung des Spiels. Sie verwischt feine Details etwas; mit DLAA wird sie nicht gebraucht.",
+   "inverted": false,
+   "tab": "screen",
+   "default": "1",
+   "live": true,
+   "section": "display",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "The game's own FXAA after the post effects; with DLAA on it is not needed. Changes while the game runs take effect at once."
+  },
+  "color_preset": {
+   "key": "color_preset",
+   "group": "Farbe",
+   "label": "Farbprofil",
+   "kind": "choice",
+   "desc": "Setzt die vier Werte darunter. Lebendig: mehr Kontrast und Sättigung, Schatten etwas aufgehellt (für OLED-Bildschirme). Klarheit: etwas mehr Kontrast, Sättigung und Helligkeit. Wird ein Wert verändert, wird das Profil zu Eigenes. Das HUD ändert sich mit dem Bild, dieses Menü nicht.",
+   "tab": "screen",
+   "default": "default",
+   "live": true,
+   "section": "display",
+   "options": [
+    {
+     "value": "default",
+     "label": "Original"
+    },
+    {
+     "value": "vivid",
+     "label": "Lebendig (OLED)"
+    },
+    {
+     "value": "clarity",
+     "label": "Klarheit"
+    },
+    {
+     "value": "custom",
+     "label": "Eigenes"
+    }
+   ],
+   "descEn": "Colour adjustment of the picture, HUD included, before it is scaled to the window: brightness (-30 to 30, added in %), contrast and saturation (70 to 150 and 50 to 200 %), gamma (0.8 to 1.2, below 1 brightens dark tones). At 0, 100, 100 and 1 nothing runs. color_preset is the menu's profile (default, vivid, clarity, custom), which sets the four. Changes while the game runs take effect at once."
+  },
+  "color_brightness": {
+   "key": "color_brightness",
+   "group": "Farbe",
+   "label": "Helligkeit",
+   "kind": "slider",
+   "desc": "Wird zu jeder Farbe addiert; 0 lässt sie unverändert.",
+   "min": -30,
+   "max": 30,
+   "step": 1,
+   "fmt": "%+.0f %%",
+   "tab": "screen",
+   "default": "0",
+   "live": true,
+   "section": "display",
+   "descEn": ""
+  },
+  "color_contrast": {
+   "key": "color_contrast",
+   "group": "Farbe",
+   "label": "Kontrast",
+   "kind": "slider",
+   "desc": "Rückt Farben vom mittleren Grau weg (über 100 %) oder zu ihm hin; 100 % lässt sie unverändert.",
+   "min": 70,
+   "max": 150,
+   "step": 5,
+   "fmt": "%.0f %%",
+   "tab": "screen",
+   "default": "100",
+   "live": true,
+   "section": "display",
+   "descEn": ""
+  },
+  "color_saturation": {
+   "key": "color_saturation",
+   "group": "Farbe",
+   "label": "Sättigung",
+   "kind": "slider",
+   "desc": "Farbstärke gegenüber Grau; 100 % lässt sie unverändert.",
+   "min": 50,
+   "max": 200,
+   "step": 5,
+   "fmt": "%.0f %%",
+   "tab": "screen",
+   "default": "100",
+   "live": true,
+   "section": "display",
+   "descEn": ""
+  },
+  "color_gamma": {
+   "key": "color_gamma",
+   "group": "Farbe",
+   "label": "Gamma",
+   "kind": "slider",
+   "desc": "Unter 1 hellt dunkle und mittlere Töne auf, über 1 dunkelt sie ab; 1 lässt sie unverändert.",
+   "min": 0.8,
+   "max": 1.2,
+   "step": 0.02,
+   "fmt": "%.2f",
+   "tab": "screen",
+   "default": "1",
+   "live": true,
+   "section": "display",
+   "descEn": ""
+  },
+  "hdr": {
+   "key": "hdr",
+   "group": "HDR",
+   "label": "HDR-Ausgabe",
+   "kind": "toggle",
+   "desc": "Helle Lichter auf einem HDR-Bildschirm. Erfordert eingeschaltetes HDR in Windows („HDR verwenden“) oder einen Wayland-Compositor mit Farbverwaltung; ohne bleibt das Bild SDR. Wirkt nach einem Neustart. Das Farbprofil oben gilt für SDR und wird bei HDR nicht verwendet.",
+   "inverted": false,
+   "tab": "screen",
+   "default": "0",
+   "live": false,
+   "section": "display",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "HDR output: hdr = 1 sends the picture as HDR10 (needs HDR on in Windows, \"Use HDR\", or a Wayland compositor with colour management; without it the picture stays SDR). The game's tonemap keeps highlights up to hdr_peak_nits (your display's peak); hdr_game_nits is the picture's white (paper white, 203 is the HDR reference) and hdr_ui_nits the HUD's and the menu's. hdr is read at start, the nits at once. The colour profile above is for SDR only."
+  },
+  "hdr_peak_nits": {
+   "key": "hdr_peak_nits",
+   "group": "HDR",
+   "label": "Spitzenhelligkeit",
+   "kind": "slider",
+   "desc": "Die Spitzenhelligkeit deines Bildschirms in Nits; die hellsten Lichter enden dort.",
+   "min": 400,
+   "max": 10000,
+   "step": 50,
+   "fmt": "%.0f",
+   "tab": "screen",
+   "default": "1000",
+   "live": true,
+   "section": "display",
+   "descEn": ""
+  },
+  "hdr_game_nits": {
+   "key": "hdr_game_nits",
+   "group": "HDR",
+   "label": "Spielhelligkeit",
+   "kind": "slider",
+   "desc": "Nits des Bildweiß (Papierweiß). 203 ist der HDR-Referenzwert; in einem hellen Raum höher stellen.",
+   "min": 80,
+   "max": 500,
+   "step": 5,
+   "fmt": "%.0f",
+   "tab": "screen",
+   "default": "203",
+   "live": true,
+   "section": "display",
+   "descEn": ""
+  },
+  "hdr_ui_nits": {
+   "key": "hdr_ui_nits",
+   "group": "HDR",
+   "label": "Helligkeit von HUD und Menü",
+   "kind": "slider",
+   "desc": "Nits des Weiß von HUD und diesem Menü.",
+   "min": 80,
+   "max": 500,
+   "step": 5,
+   "fmt": "%.0f",
+   "tab": "screen",
+   "default": "203",
+   "live": true,
+   "section": "display",
+   "descEn": ""
+  },
+  "hdr_hue": {
+   "key": "hdr_hue",
+   "group": "HDR",
+   "label": "Farbtonkorrektur für Spitzlichter",
+   "kind": "slider",
+   "desc": "Helle Farben wie Feuer und Funken gehen wie im eigenen SDR-Bild des Spiels ins Weiße über, passend zum Licht, das sie werfen; 0 lässt sie voll gesättigt.",
+   "min": 0,
+   "max": 100,
+   "step": 5,
+   "fmt": "%.0f %%",
+   "tab": "screen",
+   "default": "70",
+   "live": true,
+   "section": "display",
+   "descEn": "Highlight hue correction in percent (0 to 100): bright colours such as fire turn towards white as in the game's SDR picture, matching the light they cast; 0 keeps them fully saturated. Changes take effect at once."
+  },
+  "fps_limit": {
+   "key": "fps_limit",
+   "group": null,
+   "label": "Bildratenbegrenzung",
+   "kind": "choice",
+   "desc": "Die höchste Bildrate, die das Spiel zeichnet. Über 60 ist experimentell und erfordert „Spieltempo folgt der Uhr“.",
+   "tab": "game",
+   "default": "60",
+   "live": true,
+   "section": "frame rate",
+   "options": [
+    {
+     "value": "30",
+     "label": "30 FPS"
+    },
+    {
+     "value": "40",
+     "label": "40 FPS"
+    },
+    {
+     "value": "45",
+     "label": "45 FPS"
+    },
+    {
+     "value": "60",
+     "label": "60 FPS"
+    },
+    {
+     "value": "90",
+     "label": "90 FPS"
+    },
+    {
+     "value": "120",
+     "label": "120 FPS"
+    },
+    {
+     "value": "144",
+     "label": "144 FPS"
+    },
+    {
+     "value": "display",
+     "label": "Monitorfrequenz"
+    }
+   ],
+   "descEn": "Frame rate limit: 30, 40, 45, 60, 90, 120, 144, any whole rate from 30 to 240, or display (the refresh rate of the window's monitor, at most 240). A higher rate gives 240: above it the game's physics runs out of memory. Above 60 is experimental and needs realtime = 1. Changes while the game runs take effect at once. With mailbox or fifo presentation (vk_present, the default) a frame reaches the screen at a vertical blank, so a limit that does not divide the monitor's refresh rate keeps each frame on screen for a different number of refreshes. On a 320 Hz monitor 80, 64, 40 and 32 divide it and 90 does not: 90 fps alternates 3 and 4 refreshes per frame, which reads as judder while the frame counter still shows 90. Likewise on 240 Hz 60, 48 and 40 divide it and on 144 Hz 72, 48 and 36 do, while 60 does not. vk_present = immediate shows a frame as soon as it is presented, without this quantisation, at the cost of tearing. A monitor running with variable refresh (FreeSync, G-Sync) follows the frames instead, so there any limit inside its range is even."
+  },
+  "frame_gen": {
+   "key": "frame_gen",
+   "group": null,
+   "label": "Bildgenerierung",
+   "kind": "choice",
+   "desc": "Ein erzeugtes Bild zwischen je zwei, die das Spiel zeichnet: doppelt so viele Bilder auf dem Bildschirm, das Spiel bei der halben Bildratenbegrenzung und die Steuerung etwa ein halbes Bild später. Für Bildschirme mit 120 Hz und mehr. Nicht mit DLSS oder HDR. Wirkt sofort.",
+   "tab": "game",
+   "default": "off",
+   "live": true,
+   "section": "frame rate",
+   "options": [
+    {
+     "value": "off",
+     "label": "Aus"
+    },
+    {
+     "value": "fsr3",
+     "label": "AMD FSR 3"
+    }
+   ],
+   "descEn": "Frame generation: off, or fsr3 (AMD FSR 3 frame interpolation). A generated picture goes on screen between each two the game draws: twice the pictures, the game at half of fps_limit (the limit counts the pictures shown), the controls about half a frame later. For displays of 120 Hz and more; off with DLSS or HDR output (hdr = 1; HDR until it is tested on an HDR display), and in menus and fades. Works with FSR 3.1 and FSR 4 (scene_upscaler) and with replay_workers. Applies at once.",
+   "safety": "Caution"
+  },
+  "frame_queue": {
+   "key": "frame_queue",
+   "group": null,
+   "label": "Bildwarteschlange",
+   "kind": "toggle",
+   "desc": "Das Spiel beginnt ein Bild, während das vorige noch darauf wartet, angezeigt zu werden: viel weniger ausgelassene Bilder an der Bildratenbegrenzung, bis zu ein Bild mehr Eingabeverzögerung. Wirkt sofort.",
+   "inverted": false,
+   "tab": "game",
+   "default": "0",
+   "live": true,
+   "section": "frame rate",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Frame queue: the game starts a frame while the previous one waits for its display time, so a frame that runs long still makes its turn. Far fewer dropped frames at the limit for up to one frame more input delay. Takes effect at once."
+  },
+  "lang": {
+   "key": "lang",
+   "group": null,
+   "label": "Spielsprache",
+   "kind": "choice",
+   "desc": "Sprache der Texte und Stimmen des Spiels.",
+   "tab": "game",
+   "default": "",
+   "live": false,
+   "section": "language",
+   "options": [
+    {
+     "value": "",
+     "label": "Automatisch"
+    },
+    {
+     "value": "en-US",
+     "label": "English"
+    },
+    {
+     "value": "en-GB",
+     "label": "English (UK)"
+    },
+    {
+     "value": "ja",
+     "label": "日本語"
+    },
+    {
+     "value": "fr",
+     "label": "Français"
+    },
+    {
+     "value": "fr-CA",
+     "label": "Français (Canada)"
+    },
+    {
+     "value": "de",
+     "label": "Deutsch"
+    },
+    {
+     "value": "it",
+     "label": "Italiano"
+    },
+    {
+     "value": "es",
+     "label": "Español"
+    },
+    {
+     "value": "es-419",
+     "label": "Español (Latinoamérica)"
+    },
+    {
+     "value": "pt-BR",
+     "label": "Português (Brasil) (nur 1.4.3)"
+    },
+    {
+     "value": "nl",
+     "label": "Nederlands"
+    },
+    {
+     "value": "ru",
+     "label": "Русский"
+    },
+    {
+     "value": "zh-Hans",
+     "label": "简体中文"
+    },
+    {
+     "value": "zh-Hant",
+     "label": "繁體中文"
+    },
+    {
+     "value": "ko",
+     "label": "한국어"
+    }
+   ],
+   "descEn": ""
+  },
+  "operation_mode": {
+   "key": "operation_mode",
+   "group": null,
+   "label": "Konsolenmodus",
+   "kind": "choice",
+   "desc": "Ob das Spiel glaubt, im TV- oder Handheld-Modus zu laufen.",
+   "tab": "game",
+   "default": "docked",
+   "live": false,
+   "section": "language",
+   "options": [
+    {
+     "value": "docked",
+     "label": "TV-Modus"
+    },
+    {
+     "value": "handheld",
+     "label": "Handheld"
+    }
+   ],
+   "descEn": "System mode reported to the game: docked or handheld."
+  },
+  "assume_focus": {
+   "key": "assume_focus",
+   "group": null,
+   "label": "Im Hintergrund weiterlaufen",
+   "kind": "toggle",
+   "desc": "Ein (Standard): Das Spiel läuft weiter, während du in einem anderen Fenster bist, und die Tastatur bleibt still, bis das Fenster wieder vorne ist. Aus: Es pausiert, wenn sein Fenster den Fokus verliert, wie auf der Switch beim Drücken von Home; ein so unterbrochener Ladevorgang kann dauerhaft hängen bleiben.",
+   "inverted": false,
+   "tab": "game",
+   "default": "1",
+   "live": true,
+   "section": "display",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "1, the default: the game keeps running while you are in another window; the keyboard stays quiet until the window is in front again. 0: it pauses when its window loses focus, as it does on the Switch when Home is pressed; a load interrupted that way can stop for good. Read at each focus change."
+  },
+  "volume": {
+   "key": "volume",
+   "group": null,
+   "label": "Lautstärke",
+   "kind": "slider",
+   "desc": "Gesamtlautstärke des Spiels.",
+   "min": 0,
+   "max": 100,
+   "step": 5,
+   "fmt": "%.0f %%",
+   "tab": "sound",
+   "default": "100",
+   "live": true,
+   "section": "audio",
+   "descEn": "Volume in percent (0 to 100), on top of the game's own. Changes while the game runs take effect at once."
+  },
+  "volume_music": {
+   "key": "volume_music",
+   "group": null,
+   "label": "Musiklautstärke",
+   "kind": "slider",
+   "desc": "Lautstärke der Hintergrundmusik.",
+   "min": 0,
+   "max": 100,
+   "step": 5,
+   "fmt": "%.0f %%",
+   "tab": "sound",
+   "default": "100",
+   "live": true,
+   "section": "audio",
+   "descEn": "Music, sound effects and voices (characters, creatures, Link) in percent, on top of volume. Live like volume. Below 100 the port tells the three apart by the sound files the game loads; a value moved during play reaches sounds loaded after the change at once and earlier ones by their next stream read, the rest count as effects."
+  },
+  "volume_sfx": {
+   "key": "volume_sfx",
+   "group": null,
+   "label": "Effektlautstärke",
+   "kind": "slider",
+   "desc": "Lautstärke der Soundeffekte.",
+   "min": 0,
+   "max": 100,
+   "step": 5,
+   "fmt": "%.0f %%",
+   "tab": "sound",
+   "default": "100",
+   "live": true,
+   "section": "audio",
+   "descEn": ""
+  },
+  "volume_voice": {
+   "key": "volume_voice",
+   "group": null,
+   "label": "Sprachlautstärke",
+   "kind": "slider",
+   "desc": "Lautstärke der Stimmen der Figuren.",
+   "min": 0,
+   "max": 100,
+   "step": 5,
+   "fmt": "%.0f %%",
+   "tab": "sound",
+   "default": "100",
+   "live": true,
+   "section": "audio",
+   "descEn": ""
+  },
+  "audio_channels": {
+   "key": "audio_channels",
+   "group": null,
+   "label": "Lautsprecher",
+   "kind": "choice",
+   "desc": "Stereo- oder 5.1-Surround-Ausgabe. Automatisch wählt 5.1, wenn die Lautsprecherkonfiguration von Windows sechs oder mehr Kanäle hat. Wirkt nach einem Neustart.",
+   "tab": "sound",
+   "default": "stereo",
+   "live": false,
+   "section": "audio",
+   "options": [
+    {
+     "value": "auto",
+     "label": "Automatisch"
+    },
+    {
+     "value": "stereo",
+     "label": "Stereo"
+    },
+    {
+     "value": "5.1",
+     "label": "5.1-Surround"
+    }
+   ],
+   "descEn": "Speakers: stereo, 5.1 or auto (5.1 when the Windows speaker setup has six or more channels, stereo otherwise). The game is told the same channel count and mixes for it. Takes effect at the next start."
+  },
+  "audio_device": {
+   "key": "audio_device",
+   "group": null,
+   "label": "Ausgabegerät",
+   "kind": "text",
+   "desc": "Wo der Ton abgespielt wird. Systemstandard folgt dem Standardgerät von Windows. Ein gewähltes Gerät, das getrennt wird, fällt auf den Systemstandard zurück, bis es wieder da ist. Wirkt sofort.",
+   "tab": "sound",
+   "default": "",
+   "live": true,
+   "section": "audio",
+   "descEn": "Output device: its name as the Sound tab of the menu lists it (SDL's name, e.g. Speakers (Realtek(R) Audio)), or empty / default for the system default device, which follows the Windows default. A named device that is not connected plays on the system default until it is back. Changes while the game runs take effect at once.",
+   "placeholder": "Systemstandard"
+  },
+  "pad_layout": {
+   "key": "pad_layout",
+   "group": null,
+   "label": "Tastenbelegung",
+   "kind": "choice",
+   "desc": "Welche Taste A ist. Nintendo: die rechte, wie auf der Switch. Xbox: die untere, wie auf einem Xbox-Controller beschriftet (Kreuz auf einem PlayStation-Controller). Automatisch wählt Nintendo für Controller mit Nintendo-Beschriftung und Xbox für die übrigen. Welche Controller-Tasten das Spiel anzeigt, wird unter Tastensymbole eingestellt.",
+   "tab": "controls",
+   "default": "auto",
+   "live": true,
+   "section": "input",
+   "options": [
+    {
+     "value": "auto",
+     "label": "Automatisch"
+    },
+    {
+     "value": "nintendo",
+     "label": "Nintendo (A rechts)"
+    },
+    {
+     "value": "xbox",
+     "label": "Xbox (A unten)"
+    }
+   ],
+   "descEn": "Which gamepad button is Switch A: nintendo (by position: east A, south B, west Y, north X), xbox (south A, east B, west X, north Y, as an Xbox pad labels them; cross A on a PlayStation pad) or auto (nintendo for a pad with Nintendo labels, xbox for the others). The bind_ lines below apply on top. Changes while the game runs take effect at once. 0.1.9's xbox_prompts is read as nintendo with prompts = xbox."
+  },
+  "prompts": {
+   "key": "prompts",
+   "group": null,
+   "label": "Tastensymbole",
+   "kind": "choice",
+   "desc": "Welche Controller-Tasten die Tastensymbole des Spiels zeigen. Nintendo: die eigenen des Spiels. Xbox: LB, RB, LT, RT, Menü, Ansicht und ein Steuerkreuz, dazu A, B, X und Y so, wie die Taste beschriftet ist, die die Tastenbelegung oben drückt (mit Nintendo (A rechts) ist die rechte Taste mit B beschriftet, daher zeigen die Symbole für A ein B). PlayStation: die Formen auf einem PlayStation-Controller (○ × △ □, L1, R1, L2, R2, Options und Share) auf der Taste, die die Tastenbelegung oben drückt. PC: die Tasten und Maustasten der Standardbelegung der Tastatur (E, Umschalt, Leertaste, Linksklick...) und die Maus für die Kamera. Das Spiel liest seine Symbole beim Start, daher ändern sie sich nach einem Neustart. Sie sind Teil der Spieldateien, daher behält eine Taste, die du unter Steuerung umbelegst, ihr altes Symbol auf dem Bildschirm.",
+   "tab": "controls",
+   "default": "nintendo",
+   "live": false,
+   "section": "input",
+   "options": [
+    {
+     "value": "nintendo",
+     "label": "Nintendo"
+    },
+    {
+     "value": "xbox",
+     "label": "Xbox"
+    },
+    {
+     "value": "playstation",
+     "label": "PlayStation"
+    },
+    {
+     "value": "pc",
+     "label": "PC"
+    }
+   ],
+   "descEn": "The buttons the game's prompts show: nintendo (the game's own), xbox (LB RB LT RT, Menu, View and a d-pad cross, and A B X Y as labelled on the button pad_layout presses: with nintendo, A shows as B and X as Y), playstation (○ × △ □, L1 R1 L2 R2, Options and Share, on the button pad_layout presses: with nintendo, A shows as ○), or pc (the key or mouse button the keyboard defaults press each button with: E, Shift, Space, left click, Q, R, right click, F, Tab, M, 1 to 4, W A S D, Ctrl, C, and the mouse for the right stick, whatever pad_layout). Read at start (docs/controls.md, \"Xbox and PlayStation button prompts\", \"PC button prompts\")."
+  },
+  "motion": {
+   "key": "motion",
+   "group": null,
+   "label": "Bewegungssteuerung",
+   "kind": "toggle",
+   "desc": "Zielen mit dem Gyroskop des Controllers.",
+   "inverted": false,
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "input",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Gamepad motion controls (0 = off) and vibration (0 = off)."
+  },
+  "gyro_calibration": {
+   "key": "gyro_calibration",
+   "group": null,
+   "label": "Gyro-Nullpunktkorrektur",
+   "kind": "toggle",
+   "desc": "Zieht die Ruhedrift des Controllers ab, gemessen mit der Kalibrieren-Zeile darunter. Die Messwerte bleiben gespeichert, wenn dies aus ist.",
+   "inverted": false,
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "input",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Gyro bias calibration (1 = on): the Controls tab's \"Calibrate gyro\" row measures the controller's resting drift over two seconds and subtracts it from the gyro readings, which removes the yaw drift; an attempt where the controller moved is rejected and the row says so. Nothing changes until a controller is calibrated. Off, the fusion takes the raw gyro and an attempt in progress is dropped; the four keys below stay in the file, so turning it back on restores the last calibration."
+  },
+  "gyro_auto_bias": {
+   "key": "gyro_auto_bias",
+   "group": null,
+   "label": "Gyro-Drift in Ruhe lernen",
+   "kind": "toggle",
+   "desc": "Lernt die im Gyroskop verbleibende Drift, wann immer der Controller still auf einem Tisch liegt, und zieht sie ab. Für Bogenzielen, das auch nach der Kalibrierung langsam wegdriftet. Von einem Controller in der Hand wird nicht gelernt. Experimentell.",
+   "inverted": false,
+   "tab": "controls",
+   "default": "0",
+   "live": true,
+   "section": "input",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Gyro drift at rest (1 = on, off by default): whenever the controller lies still (on a table, not held) for half a second, the game learns the drift left in its gyro, after the calibration above if there is one, and subtracts it, as the Switch's hid service does for its own controllers. It catches a bias that changes as the controller warms up and works without a calibration. The log says \"gyro drift at rest learned\" once it has settled. A controller held in the hand is not learned from, and there is no dead zone, so slow aiming is untouched. Off, nothing is learned or subtracted."
+  },
+  "rumble_strength": {
+   "key": "rumble_strength",
+   "group": null,
+   "label": "Vibrationsstärke",
+   "kind": "slider",
+   "desc": "Wie stark der Controller vibriert.",
+   "min": 0,
+   "max": 300,
+   "step": 10,
+   "fmt": "%.0f %%",
+   "tab": "controls",
+   "default": "130",
+   "live": true,
+   "section": "input",
+   "descEn": "Rumble strength in percent (0 to 300; 0 = off) and the exponent on the amplitude (0.2 to 1.5; lower = weak pulses stronger, 1 = linear). rumble_triggers = 1 also drives the impulse triggers of an Xbox pad."
+  },
+  "rumble_curve": {
+   "key": "rumble_curve",
+   "group": null,
+   "label": "Vibrationskurve",
+   "kind": "slider",
+   "desc": "Niedrigere Werte verstärken schwache Vibration.",
+   "min": 0.2,
+   "max": 1.5,
+   "step": 0.05,
+   "fmt": "%.2f",
+   "tab": "controls",
+   "default": "0.6",
+   "live": true,
+   "section": "input",
+   "descEn": ""
+  },
+  "rumble_triggers": {
+   "key": "rumble_triggers",
+   "group": null,
+   "label": "Trigger-Vibration (Xbox)",
+   "kind": "toggle",
+   "desc": "Lässt auch die Trigger eines Xbox-Controllers vibrieren.",
+   "inverted": false,
+   "tab": "controls",
+   "default": "0",
+   "live": true,
+   "section": "input",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": ""
+  },
+  "mouse_mode": {
+   "key": "mouse_mode",
+   "group": null,
+   "label": "Mauskamera",
+   "kind": "choice",
+   "desc": "Direkt: Die Kamera dreht sich so weit, wie sich die Maus bewegt, wie in einem PC-Spiel, ohne Totzone oder Kurve des Sticks. Stick-Emulation: Die Maus wirkt wie der rechte Stick.",
+   "tab": "controls",
+   "default": "direct",
+   "live": true,
+   "section": "input",
+   "options": [
+    {
+     "value": "stick",
+     "label": "Stick-Emulation"
+    },
+    {
+     "value": "direct",
+     "label": "Direkt"
+    }
+   ],
+   "descEn": "Mouse camera mode: direct (default) or stick. Direct turns the camera by the raw mouse motion, the same on both axes, with no stick dead zone or response curve. Stick makes the mouse a right stick. Neither changes the gamepad. The Controls tab changes this while the game runs."
+  },
+  "mouse_sens": {
+   "key": "mouse_sens",
+   "group": null,
+   "label": "Mausempfindlichkeit der Kamera",
+   "kind": "slider",
+   "desc": "Wie schnell die Maus die Kamera dreht.",
+   "min": 0,
+   "max": 10,
+   "step": 0.1,
+   "fmt": "%.1f",
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "input",
+   "descEn": "Mouse camera sensitivity (0 to 10; 0 = no mouse camera and no cursor capture). With mouse_mode = direct, 1 turns the camera 0.08 degrees per count, the same in every camera mode (about 14.3 cm a turn at 800 DPI)."
+  },
+  "menu_cursor": {
+   "key": "menu_cursor",
+   "group": null,
+   "label": "Maus in den Spielmenüs",
+   "kind": "toggle",
+   "desc": "In den eigenen Menüs des Spiels (Titel, Inventar, Läden, Antwortauswahl in Dialogen) erscheint der Zeiger: Das Element darunter wird ausgewählt, Linksklick bestätigt, Rechtsklick geht zurück. Nur wenn zuletzt die Maus oder eine Taste benutzt wurde, sodass die Menüs für einen Controller unverändert bleiben (Spiel 1.4.3).",
+   "inverted": false,
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "input",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "The mouse in the game's menus, 1.4.3 only (title, inventory, System tab, Options, shops, dialogue choices): while a menu has the game's focus box the pointer shows, the item under it takes the focus, a left click is A on it and a right click is B. On the map the mouse moves the map's cursor and the scroll wheel zooms. 0 leaves the menus and the map to the keys and the pad. Changes while the game runs."
+  },
+  "map_click": {
+   "key": "map_click",
+   "group": null,
+   "label": "Linksklick auf der Karte",
+   "kind": "toggle",
+   "desc": "Auf der Karte des Purah-Pads drückt die linke Maustaste A am Kartencursor statt der Taste, auf die sie gelegt ist (standardmäßig Y). Erfordert „Maus in den Spielmenüs“ (Spiel 1.4.3).",
+   "inverted": false,
+   "tab": "controls",
+   "default": "0",
+   "live": true,
+   "section": "input",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "The left mouse button on the Purah Pad's map, 1.4.3 only. 1: it presses A at the map's cursor instead of the button it is bound to (Y by default). Needs menu_cursor = 1, which finds the map. 0 (the default) leaves the left button on its binding there, one key per controller button. Changes while the game runs."
+  },
+  "dialogue_click": {
+   "key": "dialogue_click",
+   "group": null,
+   "label": "Klicks im Dialog",
+   "kind": "toggle",
+   "desc": "Solange ein Dialogfenster offen ist, drückt Linksklick B (setzt den Text fort und überspringt sein schrittweises Einblenden) und Rechtsklick A, statt der Tasten, auf die sie gelegt sind (standardmäßig Y, das das Dialogprotokoll öffnet, und ZL). Bei der Antwortauswahl bleibt der Zeiger: Linksklick wählt (Spiel 1.4.3).",
+   "inverted": false,
+   "tab": "controls",
+   "default": "0",
+   "live": true,
+   "section": "input",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "The mouse buttons in dialogue, 1.4.3 only. 1: while a dialogue box is open left click presses B (it continues the text and skips its scroll) and right click presses A, instead of their bindings (Y by default, which opens the dialogue log, and ZL). Dialogue choices keep the pointer, where left click picks. Works with menu_cursor = 0 too. The clicks stay B and A for half a second after a box closes, as the game closes the box between two lines of a conversation. 0 (the default) leaves both buttons on their bindings there, one key per controller button. Changes while the game runs."
+  },
+  "pointer_image": {
+   "key": "pointer_image",
+   "group": null,
+   "label": "Spiel-Mauszeiger",
+   "kind": "toggle",
+   "desc": "Solange der Cursor nicht gefangen ist (Spielmenüs, dieses Menü, nach Esc), zeigt das Fenster statt des Systempfeils eine eigene goldene Pfeilspitze, passend zur Skalierung des Bildschirms.",
+   "inverted": false,
+   "tab": "controls",
+   "default": "0",
+   "live": true,
+   "section": "input",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "The mouse pointer over the game window while the cursor is not captured (the game's menus, the settings menu, after Esc). 1: a gold arrowhead with a dark edge and a turquoise gem, drawn by the port at the window's DPI, instead of the system arrow. 0 (the default) keeps the system arrow. Changes while the game runs."
+  },
+  "quicksave": {
+   "key": "quicksave",
+   "group": null,
+   "label": "Schnellspeichern/-laden",
+   "kind": "toggle",
+   "desc": "Eine Taste speichert das Spiel sofort, eine andere lädt diesen Spielstand (die zwei Zeilen darunter: standardmäßig F6 und F7, wie in Half-Life), ohne Menü auf dem Bildschirm. Nur Tastatur- und Maustasten, nur Spiel 1.4.3. Schnellspeichern fordert vom Spiel eine seiner eigenen automatischen Speicherungen an, ersetzt also die älteste automatische Speicherung (der manuelle Spielstand bleibt), behält eine Kopie davon als Schnellspeicherstand (der Ordner quicksave im Profil) und zeigt \"Spiel gespeichert\" oben im Bild. Schnellladen hält das Bild auf \"Schnellspeicherstand wird geladen\", während es unsichtbar die Ladeliste des Spiels durchgeht, und das Spiel lädt den Schnellspeicherstand (etwa 5 s). Wo das Spiel selbst keine automatische Speicherung anlegen würde (Zwischensequenz, Dialog), wird nichts gespeichert und die Zeile sagt das.",
+   "inverted": false,
+   "tab": "controls",
+   "default": "0",
+   "live": true,
+   "section": "input",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Quick save and quick load, 1.4.3 only. 1: quicksave_key saves the game at once and quickload_key loads that save (F6 and F7 by default, as in Half-Life), with no menu on the screen. Quick save makes one of the game's own autosaves and keeps a copy of it in the profile's quicksave folder; quick load loads that copy through the game's load list, which runs out of sight (the picture holds on \"Loading the quick save\" for about 5 s). \"Game saved\" shows at the top of the picture. Where the game would not autosave itself (a cutscene, an event, a fight), or while a menu or a dialogue box is open, nothing is saved and the line says so. A quick save replaces the oldest autosave, as the game's own autosaves do; the manual save is not touched. Keyboard and mouse keys only. While it is on, the two keys do nothing else. 0 (the default) leaves both keys alone. Changes while the game runs.",
+   "safety": "Save risk"
+  },
+  "walk_key": {
+   "key": "walk_key",
+   "group": null,
+   "label": "Gehen-Taste",
+   "kind": "choice",
+   "desc": "Gedrückt halten, um die Tastatur-Sticks nur teilweise zu neigen, sodass die Tastatur geht statt rennt. Der Geh-Anteil legt fest, wie weit. Controller und Maus sind nicht betroffen.",
+   "tab": "controls",
+   "default": "none",
+   "live": true,
+   "section": "input",
+   "options": [
+    {
+     "value": "none",
+     "label": "Aus"
+    },
+    {
+     "value": "lshift",
+     "label": "Shift"
+    },
+    {
+     "value": "lalt",
+     "label": "Alt"
+    },
+    {
+     "value": "lctrl",
+     "label": "Ctrl"
+    },
+    {
+     "value": "tab",
+     "label": "Tab"
+    },
+    {
+     "value": "capslock",
+     "label": "Caps Lock"
+    }
+   ],
+   "descEn": "The keyboard's sticks are all or nothing, so the game only sees a full tilt from them; while this key is held the keyboard-driven stick values shrink and the keyboard can walk instead of run. Key names as in the bind_ lines below, none turns it off. 0.2 to 0.9, the default holds for anything else. Only the keyboard is scaled: the mouse camera and the gamepad are unchanged. The Controls tab sets both. The default stops just above half because a keyboard sample of 32767 times 0.5 is one short of the 16384 the game's stick-direction bits need, and below that the keyboard stick reads as a partial tilt only."
+  },
+  "walk_scale": {
+   "key": "walk_scale",
+   "group": null,
+   "label": "Geh-Anteil",
+   "kind": "slider",
+   "desc": "Die Neigung der Tastatur-Sticks, solange die Gehen-Taste gehalten wird. Die Hälfte ist Gehen, volle Neigung Rennen.",
+   "min": 0.2,
+   "max": 0.9,
+   "step": 0.01,
+   "fmt": "%.2f",
+   "tab": "controls",
+   "default": "0.51",
+   "live": true,
+   "section": "input",
+   "descEn": ""
+  },
+  "freecam_patch": {
+   "key": "freecam_patch",
+   "group": null,
+   "label": "Freie Kamera",
+   "kind": "toggle",
+   "desc": "Lässt eine Tastenkombination oder eine Taste darunter die Ansicht von Link lösen und frei fliegen. Standardmäßig aus: Ist sie aus, läuft der Kameracode des Spiels unverändert. Wirkt nach einem Neustart. Spielversion 1.4.3.",
+   "inverted": false,
+   "tab": "controls",
+   "default": "0",
+   "live": false,
+   "section": "input",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Free camera (game 1.4.3): 1 puts its hook in the game's camera update; 0, the default, runs the game's camera code as shipped and the combo and key below do nothing. Read at start.",
+   "safety": "Safe"
+  },
+  "freecam_pad": {
+   "key": "freecam_pad",
+   "group": null,
+   "label": "Freie-Kamera-Kombi",
+   "kind": "choice",
+   "desc": "Gleichzeitig gedrückte Controller-Tasten, die die Ansicht durch drei Stufen schalten: Sie verlässt Link und fliegt, sie bleibt, wo sie gelassen wurde, während Link weiterspielt, und sie kehrt zurück. Während sie fliegt, erhält das Spiel keine Eingaben: Der linke Stick fliegt entlang der Blickrichtung und seitwärts, die Trigger nach oben und unten, der rechte Stick dreht, und jeder Druck auf L oder R halbiert oder verdoppelt das Tempo. Bei festgestellter Ansicht geht Link dorthin, wohin der linke Stick auf dem Bildschirm zeigt. Spielversion 1.4.3.",
+   "tab": "controls",
+   "default": "none",
+   "live": true,
+   "section": "input",
+   "options": [
+    {
+     "value": "zl+zr+lstick",
+     "label": "zl+zr+lstick"
+    },
+    {
+     "value": "zl+zr+rstick",
+     "label": "zl+zr+rstick"
+    },
+    {
+     "value": "l+r+lstick",
+     "label": "l+r+lstick"
+    },
+    {
+     "value": "l+r+rstick",
+     "label": "l+r+rstick"
+    },
+    {
+     "value": "none",
+     "label": "none"
+    }
+   ],
+   "descEn": "The gamepad combo that steps it through move, lock and off, buttons by position joined with +, the pad: names of the bind_ lines. While it moves the game gets no input and the view flies: the left stick along the view and sideways, the triggers straight up and down, the right stick turns; each press of L halves the speed, of R doubles it. Locked, the view stays and Link walks where the left stick points on screen (docs/controls.md, \"Free camera\"). none turns the combo off. Default: none;"
+  },
+  "gameplay_tweaks_enabled": {
+   "key": "gameplay_tweaks_enabled",
+   "group": "Gameplay-Anpassungen",
+   "label": "Gameplay-Anpassungen",
+   "kind": "toggle",
+   "desc": "Mausrad-Steuerung für Drehung und Abstand der Ultrahand, Wechsel von Gegenständen und Waffen und sanften Karten-Zoom.",
+   "inverted": false,
+   "tab": "controls",
+   "default": "0",
+   "live": true,
+   "section": "gameplay tweaks",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": ""
+  },
+  "gameplay_ultrahand_rotate": {
+   "key": "gameplay_ultrahand_rotate",
+   "group": "Gameplay-Anpassungen",
+   "label": "Ultrahand-Drehung per Mausrad",
+   "kind": "toggle",
+   "desc": "Mit der Ultrahand gehaltene Objekte direkt mit dem Mausrad drehen.",
+   "inverted": false,
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "gameplay tweaks",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": ""
+  },
+  "gameplay_ultrahand_c_axis": {
+   "key": "gameplay_ultrahand_c_axis",
+   "group": "Gameplay-Anpassungen",
+   "label": "Ultrahand-Drehachse mit C",
+   "kind": "toggle",
+   "desc": "C beim Scrollen halten, um gehaltene Objekte um die andere Achse zu drehen.",
+   "inverted": false,
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "gameplay tweaks",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": ""
+  },
+  "gameplay_rotation_sensitivity": {
+   "key": "gameplay_rotation_sensitivity",
+   "group": "Gameplay-Anpassungen",
+   "label": "Ultrahand-Drehempfindlichkeit",
+   "kind": "slider",
+   "desc": "Wie schnell das Mausrad gehaltene Objekte dreht.",
+   "min": 0.25,
+   "max": 4,
+   "step": 0.05,
+   "fmt": "%.2fx",
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "gameplay tweaks",
+   "descEn": ""
+  },
+  "gameplay_ultrahand_distance": {
+   "key": "gameplay_ultrahand_distance",
+   "group": "Gameplay-Anpassungen",
+   "label": "Ultrahand-Abstand per Mausrad",
+   "kind": "toggle",
+   "desc": "Rechtsklick + Mausrad schiebt gehaltene Objekte weg oder zieht sie heran.",
+   "inverted": false,
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "gameplay tweaks",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": ""
+  },
+  "gameplay_distance_sensitivity": {
+   "key": "gameplay_distance_sensitivity",
+   "group": "Gameplay-Anpassungen",
+   "label": "Ultrahand-Abstandsempfindlichkeit",
+   "kind": "slider",
+   "desc": "Wie schnell das Mausrad den Objektabstand ändert.",
+   "min": 0.25,
+   "max": 4,
+   "step": 0.05,
+   "fmt": "%.2fx",
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "gameplay tweaks",
+   "descEn": ""
+  },
+  "gameplay_weapon_wheel": {
+   "key": "gameplay_weapon_wheel",
+   "group": "Gameplay-Anpassungen",
+   "label": "Waffenwahl per Mausrad",
+   "kind": "toggle",
+   "desc": "Beim freien Erkunden das Mausrad drehen, um Waffen zu wechseln. Mit E bestätigen.",
+   "inverted": false,
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "gameplay tweaks",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": ""
+  },
+  "gameplay_weapon_sensitivity": {
+   "key": "gameplay_weapon_sensitivity",
+   "group": "Gameplay-Anpassungen",
+   "label": "Empfindlichkeit der Waffenwahl",
+   "kind": "slider",
+   "desc": "Nötige Mausrad-Schritte bis zur nächsten Waffe.",
+   "min": 0.25,
+   "max": 4,
+   "step": 0.05,
+   "fmt": "%.2fx",
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "gameplay tweaks",
+   "descEn": ""
+  },
+  "gameplay_item_wheel": {
+   "key": "gameplay_item_wheel",
+   "group": "Gameplay-Anpassungen",
+   "label": "Schnellmenü-Auswahl per Mausrad",
+   "kind": "toggle",
+   "desc": "Das Mausrad drehen, um bei offenem Schnellauswahlmenü durch die Gegenstände zu blättern.",
+   "inverted": false,
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "gameplay tweaks",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": ""
+  },
+  "gameplay_item_sensitivity": {
+   "key": "gameplay_item_sensitivity",
+   "group": "Gameplay-Anpassungen",
+   "label": "Mausrad-Empfindlichkeit im Schnellmenü",
+   "kind": "slider",
+   "desc": "Nötige Mausrad-Schritte, um in Schnellauswahlmenüs zum nächsten Gegenstand zu gelangen.",
+   "min": 0.25,
+   "max": 4,
+   "step": 0.05,
+   "fmt": "%.2fx",
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "gameplay tweaks",
+   "descEn": ""
+  },
+  "gameplay_item_ad": {
+   "key": "gameplay_item_ad",
+   "group": "Gameplay-Anpassungen",
+   "label": "Schnellmenü-Navigation mit A / D",
+   "kind": "toggle",
+   "desc": "A / D drücken, um in Schnellauswahlmenüs nach links und rechts zu wechseln.",
+   "inverted": false,
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "gameplay tweaks",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": ""
+  },
+  "gameplay_map_zoom": {
+   "key": "gameplay_map_zoom",
+   "group": "Gameplay-Anpassungen",
+   "label": "Sanfter Karten-Zoom",
+   "kind": "toggle",
+   "desc": "Sanfter Zoom mit Nachlauf auf der Karte des Purah-Pads per Mausrad.",
+   "inverted": false,
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "gameplay tweaks",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": ""
+  },
+  "gameplay_map_zoom_sensitivity": {
+   "key": "gameplay_map_zoom_sensitivity",
+   "group": "Gameplay-Anpassungen",
+   "label": "Karten-Zoomempfindlichkeit",
+   "kind": "slider",
+   "desc": "Wie schnell das Mausrad die Karte zoomt.",
+   "min": 0.25,
+   "max": 4,
+   "step": 0.05,
+   "fmt": "%.2fx",
+   "tab": "controls",
+   "default": "1",
+   "live": true,
+   "section": "gameplay tweaks",
+   "descEn": ""
+  },
+  "lstick_deadzone": {
+   "key": "lstick_deadzone",
+   "group": "Analogsticks",
+   "label": "Totzone linker Stick",
+   "kind": "slider",
+   "desc": "Wie weit sich ein Stick bewegen muss, bevor das Spiel es bemerkt. Erhöhe sie, wenn sich Figur oder Kamera von selbst bewegen: Stick loslassen, „Stick jetzt“ ablesen und die Totzone einige Prozent darüber setzen.",
+   "min": 0,
+   "max": 50,
+   "step": 1,
+   "fmt": "%.0f %%",
+   "tab": "controls",
+   "default": "",
+   "live": true,
+   "section": "input",
+   "descEn": "The dead zone of one stick, in place of stick_deadzone for that stick (0 to 50; unset = stick_deadzone). The Controls tab shows each stick's deflection now, so a drifting stick's resting value can be read off."
+  },
+  "rstick_deadzone": {
+   "key": "rstick_deadzone",
+   "group": "Analogsticks",
+   "label": "Totzone rechter Stick",
+   "kind": "slider",
+   "desc": "Wie weit sich ein Stick bewegen muss, bevor das Spiel es bemerkt. Erhöhe sie, wenn sich Figur oder Kamera von selbst bewegen: Stick loslassen, „Stick jetzt“ ablesen und die Totzone einige Prozent darüber setzen.",
+   "min": 0,
+   "max": 50,
+   "step": 1,
+   "fmt": "%.0f %%",
+   "tab": "controls",
+   "default": "",
+   "live": true,
+   "section": "input",
+   "descEn": ""
+  },
+  "stick_sens": {
+   "key": "stick_sens",
+   "group": "Analogsticks",
+   "label": "Kameratempo des Sticks",
+   "kind": "slider",
+   "desc": "Vervielfacht das Kameratempo des rechten Sticks im Spiel, Höchsttempo eingeschlossen, bei jeder der fünf Kameraempfindlichkeiten des Spiels. Die Maus behält ihre eigene Einstellung.",
+   "min": 0.1,
+   "max": 3,
+   "step": 0.05,
+   "fmt": "%.2f",
+   "tab": "controls",
+   "default": "1",
+   "live": false,
+   "section": "input",
+   "descEn": "Right-stick camera speed (0.1 to 3): multiplies the game's own camera turn rates, top speed included, at each of the five camera sensitivities in the game's Options. Keys bound to the right stick follow it; the mouse keeps mouse_sens. Read at start."
+  },
+  "menu_lang": {
+   "key": "menu_lang",
+   "group": null,
+   "label": "Menüsprache",
+   "kind": "choice",
+   "desc": "Sprache dieses Menüs und der Leistungsanzeige.",
+   "tab": "menu",
+   "default": "",
+   "live": true,
+   "section": "language",
+   "options": [
+    {
+     "value": "",
+     "label": "Automatisch (aus Windows)"
+    },
+    {
+     "value": "en",
+     "label": "English"
+    },
+    {
+     "value": "ru",
+     "label": "Русский"
+    },
+    {
+     "value": "pt-BR",
+     "label": "Português (Brasil)"
+    },
+    {
+     "value": "zh-Hans",
+     "label": "简体中文"
+    },
+    {
+     "value": "de",
+     "label": "Deutsch"
+    },
+    {
+     "value": "fr",
+     "label": "Français"
+    },
+    {
+     "value": "es",
+     "label": "Español"
+    },
+    {
+     "value": "it",
+     "label": "Italiano"
+    },
+    {
+     "value": "nl",
+     "label": "Nederlands"
+    },
+    {
+     "value": "ja",
+     "label": "日本語"
+    },
+    {
+     "value": "ko",
+     "label": "한국어"
+    },
+    {
+     "value": "vi",
+     "label": "Tiếng Việt"
+    }
+   ],
+   "descEn": "Language of the settings menu and the overlay: en, ru, pt-BR, zh-Hans, de, fr, es, it, nl, ja, ko or vi. Default: the Windows display language (Simplified Chinese for any Chinese), English if it is none of them."
+  },
+  "discord_rpc": {
+   "key": "discord_rpc",
+   "group": null,
+   "label": "Discord Rich Presence",
+   "kind": "toggle",
+   "desc": "Zeigt \"Spielt TotK Recomp\" mit der Spielzeit in deinem Discord-Status, solange das Spiel läuft. discord_app_id und discord_image in totk.ini wählen die Anwendung.",
+   "inverted": false,
+   "tab": "menu",
+   "default": "0",
+   "live": true,
+   "section": "discord",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Rich Presence: \"Playing TotK Recomp\" with the play time in your Discord status while the game runs, through the local IPC of a running Discord client. 1 = on; the Menu tab of the settings menu (F1) switches it too, and the change reaches the presence thread at once."
+  },
+  "realtime": {
+   "key": "realtime",
+   "group": "Im Port enthalten",
+   "label": "Spieltempo folgt der Uhr",
+   "kind": "toggle",
+   "desc": "Lässt das Spiel nach Echtzeit laufen, sodass ein langsames Bild das Spiel nicht verlangsamt.",
+   "inverted": false,
+   "tab": "mods",
+   "default": "1",
+   "live": false,
+   "section": "frame rate",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Real-time frame step: game speed follows the clock instead of the frame count."
+  },
+  "cloth_realtime": {
+   "key": "cloth_realtime",
+   "group": "Im Port enthalten",
+   "label": "Stoff nach der Uhr",
+   "kind": "toggle",
+   "desc": "Lässt auch Stoff und Haare nach Echtzeit laufen.",
+   "inverted": false,
+   "tab": "mods",
+   "default": "1",
+   "live": false,
+   "section": "frame rate",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Cloth simulation on the real-time clock. Needs realtime = 1."
+  },
+  "highfps_fix": {
+   "key": "highfps_fix",
+   "group": "Im Port enthalten",
+   "label": "Korrekturen für hohe Bildraten",
+   "kind": "toggle",
+   "desc": "Korrigiert Physik, die über 30 Bildern pro Sekunde falsch läuft, und Objekte, die über 60 durchsichtig oder unsichtbar bleiben.",
+   "inverted": false,
+   "tab": "mods",
+   "default": "1",
+   "live": false,
+   "section": "frame rate",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Fix for physics that bounce at high frame rates."
+  },
+  "climb_fix": {
+   "key": "climb_fix",
+   "group": "Im Port enthalten",
+   "label": "Klettertempo-Korrektur",
+   "kind": "toggle",
+   "desc": "Hält das Klettern an Wänden und Leitern über 60 Bildern pro Sekunde auf voller Geschwindigkeit, sodass Link oben ankommt.",
+   "inverted": false,
+   "tab": "mods",
+   "default": "1",
+   "live": false,
+   "section": "frame rate",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Climbing walls and ladders at full speed above 60 fps; 30 and 60 fps are unchanged. Needs realtime = 1."
+  },
+  "async_preempt": {
+   "key": "async_preempt",
+   "group": "Zeitplanung",
+   "label": "Unterbrechung auf virtuellen Kernen",
+   "kind": "choice",
+   "desc": "Erlaubt einem Spiel-Thread, einen anderen auf demselben virtuellen Kern zu unterbrechen.",
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "options": [
+    {
+     "value": "0",
+     "label": "Aus"
+    },
+    {
+     "value": "1",
+     "label": "Ein"
+    },
+    {
+     "value": "2",
+     "label": "Nur Vererbung"
+    }
+   ],
+   "descEn": "Scheduling. A thread waiting for a virtual core interrupts the owner when it runs game code: 1 = on, 2 = priority inheritance without the interrupt, 0 = off (the old scheduling)."
+  },
+  "host_checkpoint": {
+   "key": "host_checkpoint",
+   "group": "Zeitplanung",
+   "label": "Schnelle Kernübergabe",
+   "kind": "toggle",
+   "desc": "Ein Spiel-Thread gibt seinen virtuellen Kern an einen wichtigeren ab, sobald er den Code des Ports verlässt, nicht erst beim nächsten Systemaufruf.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "With async_preempt on, a thread asked to give its virtual core to a better one gives it up as soon as it returns from a port function (graphics, memory, files) to game code, instead of at its next system call or interrupt; an interrupt that lands inside a port function is refused. 0 or 1. Default: on. On a Ryzen 9 7900X with 4 cores the frame on the sky islands was about 5% shorter."
+  },
+  "sync_ahead": {
+   "key": "sync_ahead",
+   "group": "Zeitplanung",
+   "label": "Ein Bild vor der GPU",
+   "kind": "toggle",
+   "desc": "Das Spiel baut das nächste Bild, während die Grafikkarte noch das vorige zeichnet. Mehr Bilder pro Sekunde, ein Bild mehr Eingabeverzögerung.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "One frame ahead of the GPU. Let the game build the next frame while the GPU still draws the previous one, 0 or 1. Default: on. Each frame the game waits once for the GPU to finish the frame it presented last; with 1 that wait covers the frame before it instead. On Great Sky Island (Linux, RX 9070 XT) with shadow_defer = 1 this took about 73 to 100 fps. Costs one more frame of input delay, and frame times vary more from frame to frame than with 0. GPU results the game reads back every frame after that wait, for example its depth queries, can be a frame old; a result it reads only once is waited for. Works on 1.1.0, 1.2.1 and 1.4.3. With shadow storage (shadow below; on by default on Linux and Wine) the GPU reads copies of the game's memory; without it, on a discrete GPU (memory = mirror or auto), the GPU reads the game's memory in place and guards copy or wait for what the game rewrites while the GPU still reads it (no shadow copies, about 1 ms a frame less on a weak CPU). With memory = import and no shadow storage the setting is ignored and the log says so."
+  },
+  "replay_async": {
+   "key": "replay_async",
+   "group": "Zeitplanung",
+   "label": "GPU-Bildvorbereitung im eigenen Thread",
+   "kind": "toggle",
+   "desc": "Bereitet Bilder für die GPU in einem eigenen Thread statt im Spiel-Thread vor. Fügt bis zu ein Bild Latenz hinzu.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "0",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Replay NVN submissions on their own thread, at most one frame behind the game, 0 or 1. Default: off. Helps where the game waits for the GPU; adds up to a frame of latency."
+  },
+  "replay_workers": {
+   "key": "replay_workers",
+   "group": "Zeitplanung",
+   "label": "GPU-Vorbereitungsthreads",
+   "kind": "choice",
+   "desc": "Bereitet große Bilder auf mehreren Threads gleichzeitig für die GPU vor. Hilft, wenn die CPU die Bildrate begrenzt; braucht 8 oder mehr logische Prozessoren. Aus bereitet auf einem Thread vor.",
+   "tab": "advanced",
+   "default": "0",
+   "live": false,
+   "section": "performance",
+   "options": [
+    {
+     "value": "0",
+     "label": "Aus"
+    },
+    {
+     "value": "2",
+     "label": "2"
+    },
+    {
+     "value": "3",
+     "label": "3"
+    },
+    {
+     "value": "4",
+     "label": "4"
+    },
+    {
+     "value": "6",
+     "label": "6"
+    },
+    {
+     "value": "8",
+     "label": "8"
+    },
+    {
+     "value": "12",
+     "label": "12"
+    },
+    {
+     "value": "16",
+     "label": "16"
+    }
+   ],
+   "descEn": "Record each large submission in chunks on this many threads (0 to 16; 0 = one thread, the default). The chunks go to the GPU in order. In the town at 4K on an RTX 5070, 4 cut the replay from 8.2 to 4.5 ms a frame (71 to 79 fps); more threads add little. Needs 8 or more logical processors to help. Contact shadows, the scene upscaler and frame generation run in chunks too. Read at start."
+  },
+  "timer_1ms": {
+   "key": "timer_1ms",
+   "group": "Zeitplanung",
+   "label": "Windows-Timer mit 1 ms",
+   "kind": "toggle",
+   "desc": "Erhöht die Auflösung des Systemtimers auf 1 ms für gleichmäßigere Bildzeiten.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Windows timer resolution of 1 ms for steadier frame pacing (0 = the Windows default)."
+  },
+  "pipe_wait": {
+   "key": "pipe_wait",
+   "group": "Shader und Pipelines",
+   "label": "Umgang mit wartenden Draws",
+   "kind": "choice",
+   "desc": "Standard behält die aktuelle Zeitplanung mit einem reservierten Worker für wartende Draws; Alt (Draw) verwendet die vorherige Zeitplanung.",
+   "tab": "advanced",
+   "default": "default",
+   "live": false,
+   "section": "performance",
+   "options": [
+    {
+     "value": "default",
+     "label": "Standard"
+    },
+    {
+     "value": "draw",
+     "label": "Alt (Draw)"
+    }
+   ],
+   "descEn": "Shaders and pipelines. Draws whose pipeline is still building: default waits on a reserved worker; draw is the previous scheduling."
+  },
+  "pipe_skip": {
+   "key": "pipe_skip",
+   "group": "Shader und Pipelines",
+   "label": "Übersprungene Draws beim Pipeline-Bau",
+   "kind": "choice",
+   "desc": "Welche Draws verworfen werden, statt auf ihre Pipeline zu warten.",
+   "tab": "advanced",
+   "default": "fullscreen",
+   "live": false,
+   "section": "performance",
+   "options": [
+    {
+     "value": "strict",
+     "label": "Streng"
+    },
+    {
+     "value": "any",
+     "label": "Alle"
+    },
+    {
+     "value": "fullscreen",
+     "label": "Vollbild-Durchgänge"
+    }
+   ],
+   "descEn": "Which draws are dropped instead of waiting for their pipeline: strict (only draws into per-frame passes), any (also draws into passes whose target the previous frame rendered) or fullscreen (those and full-screen draws)."
+  },
+  "lib_prebuild": {
+   "key": "lib_prebuild",
+   "group": "Shader und Pipelines",
+   "label": "Vorbau der Stufenbibliotheken",
+   "kind": "toggle",
+   "desc": "Baut Shader-Stufenbibliotheken vorab im Hintergrund.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Build shader stage libraries in the background ahead of time, and the threads for it (1 to 16; default: a quarter of the CPU threads)."
+  },
+  "lib_prebuild_threads": {
+   "key": "lib_prebuild_threads",
+   "group": "Shader und Pipelines",
+   "label": "Threads für den Vorbau der Stufenbibliotheken",
+   "kind": "choice",
+   "desc": "Threads für den Vorbau; Automatisch wählt eine Zahl passend zur CPU.",
+   "tab": "advanced",
+   "default": "",
+   "live": false,
+   "section": "performance",
+   "options": [
+    {
+     "value": "",
+     "label": "Automatisch"
+    },
+    {
+     "value": "1",
+     "label": "1"
+    },
+    {
+     "value": "2",
+     "label": "2"
+    },
+    {
+     "value": "4",
+     "label": "4"
+    },
+    {
+     "value": "6",
+     "label": "6"
+    },
+    {
+     "value": "8",
+     "label": "8"
+    },
+    {
+     "value": "12",
+     "label": "12"
+    },
+    {
+     "value": "16",
+     "label": "16"
+    },
+    {
+     "value": "24",
+     "label": "24"
+    },
+    {
+     "value": "32",
+     "label": "32"
+    },
+    {
+     "value": "48",
+     "label": "48"
+    },
+    {
+     "value": "64",
+     "label": "64"
+    }
+   ],
+   "descEn": ""
+  },
+  "pipe_prebuild": {
+   "key": "pipe_prebuild",
+   "group": "Shader und Pipelines",
+   "label": "Pipeline-Vorbau",
+   "kind": "toggle",
+   "desc": "Baut bekannte Pipelines vorab.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Build known pipelines ahead of time."
+  },
+  "prewarm_xlate": {
+   "key": "prewarm_xlate",
+   "group": "Shader und Pipelines",
+   "label": "Übersetzer vorwärmen",
+   "kind": "choice",
+   "desc": "Threads, die bekannte Shader beim Start übersetzen; Automatisch nimmt die Hälfte der CPU-Threads, höchstens 16.",
+   "tab": "advanced",
+   "default": "",
+   "live": false,
+   "section": "performance",
+   "options": [
+    {
+     "value": "",
+     "label": "Automatisch"
+    },
+    {
+     "value": "1",
+     "label": "1"
+    },
+    {
+     "value": "2",
+     "label": "2"
+    },
+    {
+     "value": "4",
+     "label": "4"
+    },
+    {
+     "value": "6",
+     "label": "6"
+    },
+    {
+     "value": "8",
+     "label": "8"
+    },
+    {
+     "value": "12",
+     "label": "12"
+    },
+    {
+     "value": "16",
+     "label": "16"
+    },
+    {
+     "value": "24",
+     "label": "24"
+    },
+    {
+     "value": "32",
+     "label": "32"
+    },
+    {
+     "value": "48",
+     "label": "48"
+    },
+    {
+     "value": "64",
+     "label": "64"
+    }
+   ],
+   "descEn": "Threads that translate known shaders at start (1 to 64; default: half the CPU threads, at most 16)."
+  },
+  "gpl": {
+   "key": "gpl",
+   "group": "Shader und Pipelines",
+   "label": "Grafik-Pipeline-Bibliothek",
+   "kind": "toggle",
+   "desc": "Verwendet die Vulkan-Erweiterung für Pipeline-Bibliotheken; ausschalten, wenn dein Treiber damit Probleme macht.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Vulkan graphics pipeline library, 0 or 1. Default: on."
+  },
+  "astc": {
+   "key": "astc",
+   "group": "Texturen und Speicher",
+   "label": "ASTC-Texturdekodierung",
+   "kind": "choice",
+   "desc": "Wo komprimierte ASTC-Texturen dekodiert werden.",
+   "tab": "advanced",
+   "default": "auto",
+   "live": false,
+   "section": "performance",
+   "options": [
+    {
+     "value": "auto",
+     "label": "Automatisch"
+    },
+    {
+     "value": "gpu",
+     "label": "GPU-Shader"
+    },
+    {
+     "value": "native",
+     "label": "Nativ"
+    },
+    {
+     "value": "cpu",
+     "label": "CPU"
+    }
+   ],
+   "descEn": "Textures and memory. ASTC texture decoding: native (the GPU's own ASTC support), gpu (a compute shader), cpu, or auto (native when the GPU has it, gpu otherwise)."
+  },
+  "memory": {
+   "key": "memory",
+   "group": "Texturen und Speicher",
+   "label": "GPU-Speichermodus",
+   "kind": "choice",
+   "desc": "Wie der Spielspeicher mit der GPU geteilt wird.",
+   "tab": "advanced",
+   "default": "auto",
+   "live": false,
+   "section": "performance",
+   "options": [
+    {
+     "value": "auto",
+     "label": "Automatisch"
+    },
+    {
+     "value": "import",
+     "label": "Import"
+    },
+    {
+     "value": "mirror",
+     "label": "Spiegel"
+    },
+    {
+     "value": "verify",
+     "label": "Prüfen"
+    }
+   ],
+   "descEn": "Game memory shared with the GPU: auto (mirror on a discrete GPU, import on an integrated one), import (host memory imported into Vulkan), mirror (pools used as buffers get a copy in video memory) or verify (mirror plus a check of every copy; slow). On a discrete GPU import can be far slower than mirror, not slightly slower: the GPU reads the game's pools over PCIe. A 5070 Ti Laptop went from 6 ms to 135-230 ms of GPU time per frame with import (5 fps on the title screen, bound: gpu, every line of the perf window waiting on a fence). The log names the mode in use: \"mem: mode import\" or \"mem: mode mirror\"."
+  },
+  "tex_alias": {
+   "key": "tex_alias",
+   "group": "Texturen und Speicher",
+   "label": "Textur-Aliasing",
+   "kind": "toggle",
+   "desc": "Eine neue Textur im Speicher einer lebenden Textur beginnt mit deren Inhalt statt leer.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "A new texture created over a live texture's memory starts with that content instead of empty."
+  },
+  "tex_vram_pressure": {
+   "key": "tex_vram_pressure",
+   "group": "Texturen und Speicher",
+   "label": "Texturspeicher-Grenze",
+   "kind": "slider",
+   "desc": "Prozent des Videospeichers, ab dem vom Spiel freigegebene Texturen verworfen werden (sie kommen bei Bedarf aus dem Speicher zurück). 0 behält sie.",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "fmt": "%.0f%%",
+   "tab": "advanced",
+   "default": "90",
+   "live": false,
+   "section": "performance",
+   "safety": "Caution"
+  },
+  "astc_bc": {
+   "key": "astc_bc",
+   "group": "Texturen und Speicher",
+   "label": "ASTC zu BC3 komprimieren",
+   "kind": "choice",
+   "desc": "Mit dem GPU-Dekoder: kodiert dekodierte ASTC-Texturen zu BC3 um, ein Viertel des Videospeichers. Für GPUs mit 4 GB oder weniger; Texturen wirken etwas klotziger.",
+   "tab": "advanced",
+   "default": "",
+   "live": false,
+   "section": "performance",
+   "options": [
+    {
+     "value": "",
+     "label": "Automatisch"
+    },
+    {
+     "value": "0",
+     "label": "Aus"
+    },
+    {
+     "value": "1",
+     "label": "Ein"
+    }
+   ],
+   "descEn": "With astc = gpu: re-encode the decoded ASTC textures to BC3, a quarter of the video memory, textures slightly blockier, 0 or 1. Default: on when the GPU has less than 5 GB of video memory, off otherwise."
+  },
+  "lod_guard": {
+   "key": "lod_guard",
+   "group": "Render-Korrekturen",
+   "label": "LOD-Schutz",
+   "kind": "toggle",
+   "desc": "Verhindert, dass Objekte für ein Bild an der falschen Stelle aufblitzen oder die Ferne flach wirkt, indem gewartet wird, bis das Spiel die Detailstufen-Daten fertig geschrieben hat, bevor die GPU sie liest.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Render fixes. Wait for the game to finish rewriting level-of-detail data before the GPU reads it: stops objects flashing in the wrong place and a flat far field for a frame."
+  },
+  "fix_c0": {
+   "key": "fix_c0",
+   "group": "Render-Korrekturen",
+   "label": "Konstantpuffer-Korrektur",
+   "kind": "toggle",
+   "desc": "Füllt die vom Treiber reservierte Konstantbank c0 (Speichergrößen, Dispatch-Größe, Punktgröße, Basisinstanz), statt Nullen zu lesen.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Fill the driver-reserved constant bank c0 (storage sizes, dispatch size, point size, base instance) instead of zeros."
+  },
+  "fix_zero": {
+   "key": "fix_zero",
+   "group": "Render-Korrekturen",
+   "label": "Neuen GPU-Speicher nullen",
+   "kind": "toggle",
+   "desc": "Neue GPU-Speicherpools beginnen mit Nullen gefüllt, wie Switch-Speicher.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "New GPU memory pools start zero-filled, as Switch memory does."
+  },
+  "bind_skip": {
+   "key": "bind_skip",
+   "group": "Render-Korrekturen",
+   "label": "Wiederholte Bindungen überspringen",
+   "kind": "toggle",
+   "desc": "Optimierung: überspringt unveränderte Bindungen.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Optimisations, 0 turns each off: skip bindings that did not change, remember shader lookups, reuse the previous draw's pipeline when its state repeats, remember texture descriptors between draws, update descriptors in bulk, skip push constants that did not change, bind only the vertex buffers a draw reads, compare and copy each draw's state inline, and rebuild only the parts of a draw's bindings, shaders and pipeline whose inputs changed since the draw before (check: build everything and log any difference from what would have been kept)."
+  },
+  "shader_memo": {
+   "key": "shader_memo",
+   "group": "Render-Korrekturen",
+   "label": "Shader-Merker",
+   "kind": "toggle",
+   "desc": "Optimierung: merkt sich Shader-Abfragen.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": ""
+  },
+  "pipe_memo": {
+   "key": "pipe_memo",
+   "group": "Render-Korrekturen",
+   "label": "Pipeline-Merker",
+   "kind": "toggle",
+   "desc": "Optimierung: verwendet die Pipeline des vorigen Draws erneut, wenn sich sein Zustand wiederholt.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": ""
+  },
+  "tex_memo": {
+   "key": "tex_memo",
+   "group": "Render-Korrekturen",
+   "label": "Texturbindungs-Merker",
+   "kind": "toggle",
+   "desc": "Optimierung: merkt sich Texturdeskriptoren zwischen Draws.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": ""
+  },
+  "desc_template": {
+   "key": "desc_template",
+   "group": "Render-Korrekturen",
+   "label": "Deskriptor-Vorlagen",
+   "kind": "toggle",
+   "desc": "Optimierung: aktualisiert Deskriptoren gebündelt.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": ""
+  },
+  "push_skip": {
+   "key": "push_skip",
+   "group": "Render-Korrekturen",
+   "label": "Wiederholte Push-Konstanten überspringen",
+   "kind": "toggle",
+   "desc": "Optimierung: überspringt unveränderte Push-Konstanten.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": ""
+  },
+  "split_draws": {
+   "key": "split_draws",
+   "group": "Render-Korrekturen",
+   "label": "Frühe GPU-Übergabe",
+   "kind": "slider",
+   "desc": "Übergibt GPU-Arbeit zwischen Durchgängen alle N Draws in Teilen, damit die GPU früher beginnt; 0 schaltet es aus.",
+   "min": 0,
+   "max": 1000,
+   "step": 8,
+   "fmt": "%.0f",
+   "tab": "advanced",
+   "default": "64",
+   "live": false,
+   "section": "performance",
+   "descEn": "Submit GPU work in parts every N draws between passes so the GPU starts earlier (0 to 1000; 0 = off), each part at least split_us microseconds long (0 to 20000)."
+  },
+  "vk_validation": {
+   "key": "vk_validation",
+   "group": "Vulkan",
+   "label": "Validierungsschicht",
+   "kind": "toggle",
+   "desc": "Prüft jeden Vulkan-Aufruf und verlangsamt das Spiel stark.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "0",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Vulkan. Vulkan validation layer: checks every call and slows the game down a lot. Needs the layer installed (Vulkan SDK)."
+  },
+  "vk_dyn_vertex": {
+   "key": "vk_dyn_vertex",
+   "group": "Vulkan",
+   "label": "Dynamischer Vertex-Zustand",
+   "kind": "choice",
+   "desc": "Erzwingt dynamische Vertex-Eingabe an oder aus; der Standard hängt von der GPU ab.",
+   "tab": "advanced",
+   "default": "",
+   "live": false,
+   "section": "performance",
+   "options": [
+    {
+     "value": "",
+     "label": "Automatisch"
+    },
+    {
+     "value": "0",
+     "label": "Aus"
+    },
+    {
+     "value": "1",
+     "label": "Ein"
+    }
+   ],
+   "descEn": "Dynamic vertex input, 0 or 1. Default: on, except on Intel's Windows driver for integrated GPUs (UHD, Iris Xe), which draws black patches with it."
+  },
+  "vk_dyn_a2c": {
+   "key": "vk_dyn_a2c",
+   "group": "Vulkan",
+   "label": "Dynamisches Alpha-to-Coverage",
+   "kind": "choice",
+   "desc": "Erzwingt dynamisches Alpha-to-Coverage an oder aus. Standard: aus beim AMD-Treiber für RDNA 2 und älter, der Figuren damit schwarz zeichnet, sonst an.",
+   "tab": "advanced",
+   "default": "",
+   "live": false,
+   "section": "performance",
+   "options": [
+    {
+     "value": "",
+     "label": "Automatisch"
+    },
+    {
+     "value": "0",
+     "label": "Aus"
+    },
+    {
+     "value": "1",
+     "label": "Ein"
+    }
+   ],
+   "descEn": "Dynamic alpha to coverage, 0 or 1. Default: on, except on AMD's driver for RDNA 2 and older (RX 400 to RX 6000), which applies alpha to coverage while the dynamic state says off and draws the characters black, and on Intel's Windows driver for integrated GPUs (UHD, Iris Xe), which draws coloured noise on foliage with it."
+  },
+  "vk_subgroup_pin": {
+   "key": "vk_subgroup_pin",
+   "group": "Vulkan",
+   "label": "Subgroup-Größe festlegen",
+   "kind": "toggle",
+   "desc": "Legt die Subgroup-Größe der Shader fest.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "1",
+   "live": false,
+   "section": "performance",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Pin the shader subgroup size to 32 when the GPU allows it."
+  },
+  "trace": {
+   "key": "trace",
+   "group": "Diagnose",
+   "label": "Leistungsprotokoll",
+   "kind": "choice",
+   "desc": "Schreibt Bildzeiten in eine Datei.",
+   "tab": "advanced",
+   "default": "",
+   "live": false,
+   "section": "diagnostics",
+   "options": [
+    {
+     "value": "",
+     "label": "Aus"
+    },
+    {
+     "value": "perf",
+     "label": "Ein"
+    }
+   ],
+   "descEn": "Extra lines in the log, comma separated: svc, host, ipc, fs, gfx, perf, sched, audio, present or all. The menu's Performance log sets perf (frame timings). Default: none."
+  },
+  "flight": {
+   "key": "flight",
+   "group": "Diagnose",
+   "label": "Flugschreiber",
+   "kind": "toggle",
+   "desc": "Hält einen kurzen Verlauf und speichert ihn, wenn ein Bild hängt.",
+   "inverted": false,
+   "tab": "advanced",
+   "default": "0",
+   "live": false,
+   "section": "diagnostics",
+   "values": [
+    "0",
+    "1"
+   ],
+   "descEn": "Flight recorder: keeps the last frames and saves them to a flight folder next to the folder of totk.exe when a frame takes longer than flight_spike_ms (0 to 60000)."
+  },
+  "flight_spike_ms": {
+   "key": "flight_spike_ms",
+   "group": "Diagnose",
+   "label": "Hänger-Schwelle (ms)",
+   "kind": "slider",
+   "desc": "Bildzeit, die als Hänger zählt.",
+   "min": 20,
+   "max": 1000,
+   "step": 10,
+   "fmt": "%.0f",
+   "tab": "advanced",
+   "default": "100",
+   "live": false,
+   "section": "diagnostics",
+   "descEn": ""
+  },
+  "pass_crumbs": {
+   "key": "pass_crumbs",
+   "group": "Diagnose",
+   "label": "GPU-Durchgangsmarken",
+   "kind": "choice",
+   "desc": "Nach einem GPU-Absturz nennt das Protokoll den Render-Durchgang, der gerade lief. Automatisch: nur AMD. Ein: auch NVIDIA, mit geringen Leistungskosten.",
+   "tab": "advanced",
+   "default": "",
+   "live": false,
+   "section": "diagnostics",
+   "options": [
+    {
+     "value": "",
+     "label": "Automatisch"
+    },
+    {
+     "value": "0",
+     "label": "Aus"
+    },
+    {
+     "value": "1",
+     "label": "Ein"
+    }
+   ],
+   "descEn": "GPU pass marks: after a GPU crash (device lost) the log names the render pass or dispatch the GPU had started and the last one it finished. Unset: on AMD GPUs (VK_AMD_buffer_marker). 1: also on NVIDIA GPUs (VK_NV_device_diagnostic_checkpoints), which NVIDIA says costs a little. 0: off."
+  },
+  "input_record": {
+   "key": "input_record",
+   "group": "Diagnose",
+   "label": "Eingabeaufzeichnung",
+   "kind": "choice",
+   "desc": "Schreibt deine Eingaben für Fehlerberichte in eine Datei.",
+   "tab": "advanced",
+   "default": "",
+   "live": false,
+   "section": "input",
+   "options": [
+    {
+     "value": "",
+     "label": "Aus"
+    },
+    {
+     "value": "",
+     "label": "Ein"
+    }
+   ],
+   "descEn": "Write the input of this run to a file that replays as a script (docs/controls.md, \"Scripted input\"). Default: off."
+  },
+  "fps60": {
+   "key": "fps60",
+   "kind": "text",
+   "label": "fps60",
+   "desc": "",
+   "descEn": "Older key, read only while fps_limit is unset: fps60 = 0 means a limit of 30.",
+   "default": "1",
+   "section": "frame rate",
+   "live": true,
+   "tab": null,
+   "group": null
+  },
+  "audio": {
+   "key": "audio",
+   "kind": "text",
+   "label": "audio",
+   "desc": "",
+   "descEn": "The game's audio thread takes every queued sound command list each 5 ms instead of one, so the queue does not stay full above 200 fps. With the queue full through 300 updates the game switches its sound off for good: measured with",
+   "default": "none and after the game's audio stream was paused for 2 s and for 5 s in test runs, not while a device plays.",
+   "section": "frame rate",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "audio_drain_fix": {
+   "key": "audio_drain_fix",
+   "kind": "text",
+   "label": "audio_drain_fix",
+   "desc": "",
+   "descEn": "0 = the game's own code.",
+   "default": "1",
+   "section": "frame rate",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Safe"
+  },
+  "shutter_fix": {
+   "key": "shutter_fix",
+   "kind": "text",
+   "label": "shutter_fix",
+   "desc": "",
+   "descEn": "Game 1.4.3: the two launchers in Tenbez Shrine throw the stone ball into the other launcher's seat above 30 fps. 0 = the game's own speed, tuned for 30 fps.",
+   "default": "1",
+   "section": "frame rate",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Safe"
+  },
+  "lightning_fix": {
+   "key": "lightning_fix",
+   "kind": "text",
+   "label": "lightning_fix",
+   "desc": "",
+   "descEn": "Games 1.2.1 and 1.4.3: above 30 fps a thunderstorm has the lightning of 30 fps, instead of more distant bolts and lightning flashes the higher the frame rate. 0 = the game's own chances per frame, tuned for 30 fps.",
+   "default": "1",
+   "section": "frame rate",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Safe"
+  },
+  "ap_first_us": {
+   "key": "ap_first_us",
+   "kind": "text",
+   "label": "ap_first_us",
+   "desc": "",
+   "descEn": "With async_preempt on, microseconds a waiting thread spins for a virtual core before it first interrupts the owner, then interrupts it at most every millisecond: 10 to 1000, default 250. A shorter wait hands a busy core over sooner in a scene whose waits outlast it, at the cost of more switches between the two threads; async_preempt = 0 turns the interrupt off.",
+   "default": "250",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Caution"
+  },
+  "replay_queue_pool_fini": {
+   "key": "replay_queue_pool_fini",
+   "kind": "text",
+   "label": "replay_queue_pool_fini",
+   "desc": "",
+   "descEn": "With replay_async on, queue an nvnMemoryPoolFinalize teardown in the replay queue instead of draining the queue first, 0 or 1. Default: 1. 0 drains as before. No effect while replay_async is 0. Read at start.",
+   "default": "1",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Caution"
+  },
+  "replay_queue_write_texels": {
+   "key": "replay_queue_write_texels",
+   "kind": "text",
+   "label": "replay_queue_write_texels",
+   "desc": "",
+   "descEn": "With replay_async on, queue an nvnTextureWriteTexels image write in the replay queue instead of draining the queue first, 0 or 1. Default: 1. 0 drains as before. No effect while replay_async is 0. Read at start.",
+   "default": "1",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Caution"
+  },
+  "free_cores": {
+   "key": "free_cores",
+   "kind": "text",
+   "label": "free_cores",
+   "desc": "",
+   "descEn": "EXPERIMENTAL, THE GAME CRASHES WITH 1. 1 lifts the virtual core gate: guest threads run without the console's limit of one thread per core, and the game keeps per-core data without locks. With 1, 1.2.1 and 1.4.3 crash or hang, usually at start (#212). Keep 0 to play.",
+   "default": "0",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "shadow": {
+   "key": "shadow",
+   "kind": "text",
+   "label": "shadow",
+   "desc": "",
+   "descEn": "Shadow storage, 0 or 1: each CPU-visible memory pool of the game gets a host-visible copy that the GPU reads, in place of importing the game's memory. Default: on under Linux and Wine, off on native Windows. Costs about 0.2 ms a frame and doubles the memory of those pools (about 1.1 GB; docs/building.md). Read at start.",
+   "default": "0",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "shadow_defer": {
+   "key": "shadow_defer",
+   "kind": "text",
+   "label": "shadow_defer",
+   "desc": "",
+   "descEn": "With sync_ahead = 1: when the game changes memory the GPU still reads, queue the copy into the GPU's shadow of that memory for the GPU to run in order, 0 or 1. Default: on. With 0 the replay thread waits for the GPU to finish reading instead, which costs part of the gain.",
+   "default": "1",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "barrier_merge": {
+   "key": "barrier_merge",
+   "kind": "text",
+   "label": "barrier_merge",
+   "desc": "",
+   "descEn": "1 keeps a render pass open through the game's own Barrier calls (ORDER_FRAGMENTS | INVALIDATE_TEXTURE) when none of the pass's draws can write a storage buffer or image, making the writes visible to the next draw with a by-region barrier instead of ending the pass. A draw that samples a target written in the pass without writing it itself still ends the pass. Scenes where the game issues about a thousand such barriers a frame (the water in the Nachoyah Shrine, terrain decals) go from about 1200 passes and 10000 layout changes to about 130 passes and 150; the GPU time there fell from 24.5 to 7.8 ms a frame on Linux (RADV). The game's barrier orders every pixel, the one inside the pass only the pixel a draw writes: a driver that runs it per screen tile could show flicker or squares at the edges of water, decals or particles; 0 brings back a full barrier each time (report it). Needs the feedback layout (the default). Read at start. Default: 1.",
+   "default": "1",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Caution"
+  },
+  "zstd_native": {
+   "key": "zstd_native",
+   "kind": "text",
+   "label": "zstd_native",
+   "desc": "",
+   "descEn": "Host zstd decoder in place of the game's (0 = the game's), and a check that decodes every call both ways and logs the differences (1 = on; slow).",
+   "default": "1",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "zstd_check": {
+   "key": "zstd_check",
+   "kind": "text",
+   "label": "zstd_check",
+   "desc": "",
+   "descEn": "",
+   "default": "0",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "optref_guard": {
+   "key": "optref_guard",
+   "kind": "text",
+   "label": "optref_guard",
+   "desc": "",
+   "descEn": "Crash guards: game code that crashes on stale data skips it instead (0 = the game's own code). An optional reference holding an invalid value is treated as absent.",
+   "default": "1",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Risky"
+  },
+  "ability_guard": {
+   "key": "ability_guard",
+   "kind": "text",
+   "label": "ability_guard",
+   "desc": "",
+   "descEn": "A Recall or Ultrahand target the game would crash on is skipped for that frame.",
+   "default": "1",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Risky"
+  },
+  "report_guard": {
+   "key": "report_guard",
+   "kind": "text",
+   "label": "report_guard",
+   "desc": "",
+   "descEn": "A model scene report row with an out-of-range index is skipped for that frame (1.4.3 only).",
+   "default": "1",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Risky"
+  },
+  "autobuild_guard": {
+   "key": "autobuild_guard",
+   "kind": "text",
+   "label": "autobuild_guard",
+   "desc": "",
+   "descEn": "An Autobuild preview of a blueprint holding an actor (such as Ganondorf) skips a flag it has no object for (1.2.1 only).",
+   "default": "1",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Risky"
+  },
+  "demote": {
+   "key": "demote",
+   "kind": "text",
+   "label": "demote",
+   "desc": "",
+   "descEn": "Shaders that discard a pixel and then read how fast a value changes across neighbouring pixels (a texture's level of detail, a derivative) keep the discarded pixel running without output, as the Switch does: stops the light fringe round objects against clouds and fog on AMD. Default: 1 on AMD's own Windows driver, 0 elsewhere. 0 keeps the plain discard everywhere, 1 also uses it on other drivers. Read at start.",
+   "default": "",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "vb_used": {
+   "key": "vb_used",
+   "kind": "text",
+   "label": "vb_used",
+   "desc": "",
+   "descEn": "",
+   "default": "1",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "memx": {
+   "key": "memx",
+   "kind": "text",
+   "label": "memx",
+   "desc": "",
+   "descEn": "",
+   "default": "1",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "bind_inc": {
+   "key": "bind_inc",
+   "kind": "text",
+   "label": "bind_inc",
+   "desc": "",
+   "descEn": "",
+   "default": "0",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Caution"
+  },
+  "split_us": {
+   "key": "split_us",
+   "kind": "text",
+   "label": "split_us",
+   "desc": "",
+   "descEn": "",
+   "default": "1000",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "vk_recorder": {
+   "key": "vk_recorder",
+   "kind": "text",
+   "label": "vk_recorder",
+   "desc": "",
+   "descEn": "A thread of its own makes the Vulkan calls of each frame, 0 or 1. Default: on. Set 0 if an AMD GPU shows a black screen or stops with VK_ERROR_DEVICE_LOST.",
+   "default": "1",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "null_attach": {
+   "key": "null_attach",
+   "kind": "text",
+   "label": "null_attach",
+   "desc": "",
+   "descEn": "1 gives empty colour slots of a render pass a dummy image instead of none. Default: 0. A workaround to try if the game crashes right after the Nintendo logo on an Intel HD or UHD graphics chip (6th to 10th generation, such as HD 520 or UHD 620) with Intel's older driver (101.21xx); it costs a few MB of video memory.",
+   "default": "0",
+   "section": "performance",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Caution"
+  },
+  "device_profile": {
+   "key": "device_profile",
+   "kind": "text",
+   "label": "device_profile",
+   "desc": "",
+   "descEn": "Device profile: auto (the Steam Deck when this is one), desktop or deck. On a Steam Deck the keys this file does not set default to fullscreen = 1, window_size = 1280x800, output_res = 1280x800, render_scale = game, vk_present = fifo and fps_limit = 40 (starting points, not measured yet). Read at start.",
+   "default": "auto",
+   "section": "display",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "gpu_name": {
+   "key": "gpu_name",
+   "kind": "text",
+   "label": "gpu_name",
+   "desc": "",
+   "descEn": "",
+   "default": "NVIDIA",
+   "section": "display",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "dlaa": {
+   "key": "dlaa",
+   "kind": "text",
+   "label": "dlaa",
+   "desc": "",
+   "descEn": "The older DLSS switch, read only when scene_upscaler is not set: 1 is scene_upscaler = dlss.",
+   "default": "0",
+   "section": "display",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "dlaa_objmv": {
+   "key": "dlaa_objmv",
+   "kind": "text",
+   "label": "dlaa_objmv",
+   "desc": "",
+   "descEn": "Per-object motion vectors for DLSS: characters, animals and moving objects get their own motion instead of the camera's, so DLSS keeps their history instead of smearing or rejecting it. Costs some CPU time each frame (about 1-2 ms on a laptop CPU); 0 leaves camera-only motion. Read at start.",
+   "default": "1",
+   "section": "display",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "locale": {
+   "key": "locale",
+   "kind": "text",
+   "label": "locale",
+   "desc": "",
+   "descEn": "Language: a Windows locale such as de-DE, or a Switch code (en-US, ja, zh-Hant, ...). Default: the Windows locale.",
+   "default": "en-US",
+   "section": "language",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "discord_app_id": {
+   "key": "discord_app_id",
+   "kind": "text",
+   "label": "discord_app_id",
+   "desc": "",
+   "descEn": "The application whose name and artwork the status shows. The default is the project's own application, registered as \"TotK Recomp\" with the port's green ring icon as its art. Register your own at discord.com/developers (name and art are yours to choose) and put its id here.",
+   "default": "1567232599846293504",
+   "section": "discord",
+   "live": true,
+   "tab": null,
+   "group": null
+  },
+  "discord_image": {
+   "key": "discord_image",
+   "kind": "text",
+   "label": "discord_image",
+   "desc": "",
+   "descEn": "The key of the application's uploaded art asset shown as the status's large image.",
+   "default": "totk_512x512",
+   "section": "discord",
+   "live": true,
+   "tab": null,
+   "group": null
+  },
+  "audio_prefill_ms": {
+   "key": "audio_prefill_ms",
+   "kind": "text",
+   "label": "audio_prefill_ms",
+   "desc": "",
+   "descEn": "Audio the output queues before it starts, in ms (0 to 500).",
+   "default": "20",
+   "section": "audio",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "gyro_bias_x": {
+   "key": "gyro_bias_x",
+   "kind": "text",
+   "label": "gyro_bias_x",
+   "desc": "",
+   "descEn": "The measured bias in rad/s and the controller it was measured from, written by the game when calibration finishes; they are not meant to be typed. The bias applies only while gyro_bias_pad names the connected controller (its name, plus a hash of its serial number when it reports one), so another controller starts with no bias. One controller's bias is kept: calibrating another one replaces it.",
+   "default": "",
+   "section": "input",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "gyro_bias_y": {
+   "key": "gyro_bias_y",
+   "kind": "text",
+   "label": "gyro_bias_y",
+   "desc": "",
+   "descEn": "",
+   "default": "",
+   "section": "input",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "gyro_bias_z": {
+   "key": "gyro_bias_z",
+   "kind": "text",
+   "label": "gyro_bias_z",
+   "desc": "",
+   "descEn": "",
+   "default": "",
+   "section": "input",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "gyro_bias_pad": {
+   "key": "gyro_bias_pad",
+   "kind": "text",
+   "label": "gyro_bias_pad",
+   "desc": "",
+   "descEn": "",
+   "default": "",
+   "section": "input",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "rumble": {
+   "key": "rumble",
+   "kind": "text",
+   "label": "rumble",
+   "desc": "",
+   "descEn": "",
+   "default": "1",
+   "section": "input",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "pad_background": {
+   "key": "pad_background",
+   "kind": "text",
+   "label": "pad_background",
+   "desc": "",
+   "descEn": "The gamepad while the game window has no focus (Linux; on Windows it always plays): 1 keeps it playing behind other windows, 0 pauses it, auto pauses it only when Steam started the game, so the Steam overlay and Steam's menus (the Quick Access menu in SteamOS's Game Mode) get the gamepad while they are open. Read at start.",
+   "default": "auto",
+   "section": "input",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "stick_deadzone": {
+   "key": "stick_deadzone",
+   "kind": "text",
+   "label": "stick_deadzone",
+   "desc": "",
+   "descEn": "Gamepad stick dead zone in percent of full deflection (0 to 50). Raise it for a stick that drifts: inside the circle the stick reads centred, and the rest of its travel is scaled to start there.",
+   "default": "8",
+   "section": "input",
+   "live": true,
+   "tab": null,
+   "group": null
+  },
+  "quicksave_key": {
+   "key": "quicksave_key",
+   "kind": "text",
+   "label": "quicksave_key",
+   "desc": "",
+   "descEn": "The keys of quick save and quick load: a key name of the bind_ lines below (f2-f7 f9 f12, letters, mouse buttons, ...) or none; the Controls tab sets them by pressing the key. An unknown name is logged and the default is used. Changes while the game runs.",
+   "default": "f6",
+   "section": "input",
+   "live": true,
+   "tab": null,
+   "group": null,
+   "safety": "Safe"
+  },
+  "quickload_key": {
+   "key": "quickload_key",
+   "kind": "text",
+   "label": "quickload_key",
+   "desc": "",
+   "descEn": "",
+   "default": "f7",
+   "section": "input",
+   "live": true,
+   "tab": null,
+   "group": null,
+   "safety": "Safe"
+  },
+  "mouse_aim_scale": {
+   "key": "mouse_aim_scale",
+   "kind": "text",
+   "label": "mouse_aim_scale",
+   "desc": "",
+   "descEn": "The mouse's camera motion times this while the bow is drawn (0.1 to 3; mouse_mode = direct, game 1.4.3), on top of the 0.08 degrees per count every camera turns, the bow's included. Changes while the game runs.",
+   "default": "1",
+   "section": "input",
+   "live": true,
+   "tab": null,
+   "group": null
+  },
+  "freecam_key": {
+   "key": "freecam_key",
+   "kind": "text",
+   "label": "freecam_key",
+   "desc": "",
+   "descEn": "A key that does the same, by its name in the bind_ lines; on the keyboard the keys bound to the sticks fly and turn, the keys of ZR and ZL go up and down, those of R and L change the speed, and the mouse turns. none turns it off. Default: none.",
+   "default": "none",
+   "section": "input",
+   "live": true,
+   "tab": null,
+   "group": null
+  },
+  "mods_dir": {
+   "key": "mods_dir",
+   "kind": "text",
+   "label": "mods_dir",
+   "desc": "",
+   "descEn": "Folder with the player's mods, one subfolder per mod (<name>/romfs, <name>/exefs, <name>/cheats). Default: mods next to totk.exe.",
+   "default": "",
+   "section": "mods",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Caution"
+  },
+  "mods_order": {
+   "key": "mods_order",
+   "kind": "text",
+   "label": "mods_order",
+   "desc": "",
+   "descEn": "Load order, top first, names separated by |. The in-game menu (Mods) writes it; a mod not listed goes to the bottom. The higher mod wins whatever two mods both change: a file, bytes of the game's data, an instruction of its code. Read at start.",
+   "default": "",
+   "section": "mods",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Safe"
+  },
+  "mods_disabled": {
+   "key": "mods_disabled",
+   "kind": "text",
+   "label": "mods_disabled",
+   "desc": "",
+   "descEn": "Mods switched off, names separated by |.",
+   "default": "",
+   "section": "mods",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Safe"
+  },
+  "mods_no_code": {
+   "key": "mods_no_code",
+   "kind": "text",
+   "label": "mods_no_code",
+   "desc": "",
+   "descEn": "Mods used without their code part, names separated by |: the Mods tab's switch \"Use <mod> without its code\". Such a mod's code modules (exefs/subsdk*, a replaced exefs/main) and the ExeFS patch files the port cannot apply are left out and the rest of it is used, where otherwise the whole mod stays off. Read at start.",
+   "default": "",
+   "section": "mods",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Caution"
+  },
+  "mods_rebuild": {
+   "key": "mods_rebuild",
+   "kind": "text",
+   "label": "mods_rebuild",
+   "desc": "",
+   "descEn": "auto: when an enabled mod has cheats that change the game's code and the game was built without them, the game starts the setup's rebuild at start (a few minutes) and starts again after it. off: the game starts with the code it has. A rebuild that failed or was cancelled is not started again for the same cheats. Default: auto.",
+   "default": "auto",
+   "section": "mods",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "mods_without_code": {
+   "key": "mods_without_code",
+   "kind": "text",
+   "label": "mods_without_code",
+   "desc": "",
+   "descEn": "1: every mod is used without the code part the port cannot run, as if mods_no_code named them all: its code modules (exefs/subsdk*, a replaced exefs/main) and the ExeFS patch files the port cannot apply are left out, its RomFS files, cheats and the other patch files load. Its files may expect the missing code. 0: only the mods mods_no_code names. Read at start. Default: 0.",
+   "default": "0",
+   "section": "mods",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Caution"
+  },
+  "restbl_cache": {
+   "key": "restbl_cache",
+   "kind": "text",
+   "label": "restbl_cache",
+   "desc": "",
+   "descEn": "1: the resource size table merged from the mods' files at start is kept in <profile>/mods/ and served again at the next start when no mod file, shipped table, the mod list or order, the game files or totk.exe changed (a file counts as changed when its size, write time or file id did). It saves the merge at start. A tool that rewrites a mod file with the same size and write time is not seen: set 0 while editing mod files that way. Read at start. Default: 0.",
+   "default": "0",
+   "section": "mods",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Caution"
+  },
+  "tex_heap_extra_mb": {
+   "key": "tex_heap_extra_mb",
+   "kind": "text",
+   "label": "tex_heap_extra_mb",
+   "desc": "",
+   "descEn": "Extra room in MiB (0 to 4096) for the heap the world's textures stream into, for HD texture packs. Packs made for emulators with 8 GB of DRAM grow it in their own HeapDef table (System/HeapSize/Product.Nin_NX_NVN.HeapDef.byml.zs): the port reads that growth at start and applies it itself (about 3339 MiB for the HDPacks 4K pack), so such a pack needs nothing here. Set it for a pack that ships textures without a HeapDef. Without the room the game keeps starting its panic Blood Moon. The memory pool grows by the same amount; the larger of this and a mod's growth counts. Read at start. Default: 0. Such a pack also needs much more video memory: astc_bc = 1 ([performance]) keeps its textures at a quarter of it.",
+   "default": "0",
+   "section": "mods",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "romfs_mods": {
+   "key": "romfs_mods",
+   "kind": "text",
+   "label": "romfs_mods",
+   "desc": "",
+   "descEn": "Developer overlay: a folder with RomFS files and a manifest.tsv (tools/make_romfs_patches.py format). Players put their mods into the mods folder instead ([mods]). Default: none.",
+   "default": "",
+   "section": "files",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Save risk"
+  },
+  "shared_fonts": {
+   "key": "shared_fonts",
+   "kind": "text",
+   "label": "shared_fonts",
+   "desc": "",
+   "descEn": "Folder with the Switch shared fonts (BFTTF files, tools/extract_fonts.py output), for Chinese and Korean text. Default: shared-fonts next to totk.exe. TOTK_SHARED_FONTS overrides it.",
+   "default": "",
+   "section": "files",
+   "live": false,
+   "tab": null,
+   "group": null,
+   "safety": "Caution"
+  },
+  "cheat_0123abcd": {
+   "key": "cheat_0123abcd",
+   "kind": "text",
+   "label": "cheat_0123abcd",
+   "desc": "",
+   "descEn": "One line per cheat of the mods' cheat files, mods\\<mod>\\cheats\\<build id>.txt (docs/cheats.md); the Cheats tab of the menu writes them. cheat_<hash> = 1 switches a cheat on, the hash being FNV-1a 32 of \"<mod folder>/<cheat name>\". Default: every cheat off.",
+   "default": "1",
+   "section": "cheats",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "console": {
+   "key": "console",
+   "kind": "text",
+   "label": "console",
+   "desc": "",
+   "descEn": "The console window with the log, as before the loading window. 0: a game run shows the loading window (a panel with the start-up stage, its progress and the time left; Details shows the log) and closes the console Windows opened for it. 1: the console stays and no loading window opens. Read at start. Default: 0.",
+   "default": "0",
+   "section": "diagnostics",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "addr_report": {
+   "key": "addr_report",
+   "kind": "text",
+   "label": "addr_report",
+   "desc": "",
+   "descEn": "GPU address map: after a GPU memory fault (device lost) the log names the image or buffer that held the faulting address and whether it was freed before the fault. 1: on, where the driver has VK_EXT_device_address_binding_report. It slows the recording of GPU commands, on AMD's Windows driver more and more over a session, so turn it on only for the run that reproduces the crash. Default: 0.",
+   "default": "0",
+   "section": "diagnostics",
+   "live": false,
+   "tab": null,
+   "group": null
+  },
+  "wb_fence_limit": {
+   "key": "wb_fence_limit",
+   "kind": "text",
+   "label": "wb_fence_limit",
+   "desc": "",
+   "descEn": "Render targets up to this size (bytes, 0 to 1073741824) go back to their game memory whenever the game waits for a GPU fence. A larger target goes back too unless the GPU drew it in each of the last 16 frames. A game that reads a larger target drawn every frame without invalidating it sees stale bytes at the default. With trace = gfx the log names each dirty target that stays on the GPU (\"fence write-back skipped-drawn-every-frame\") and each one over 65536 bytes that went back (\"over-default\"). Raising it costs a copy per such target and wait.",
+   "default": "65536",
+   "section": "diagnostics",
+   "live": false,
+   "tab": null,
+   "group": null
+  }
+ }
+}

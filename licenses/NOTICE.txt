@@ -1,0 +1,17 @@
+TotK Launcher
+
+The setting names, descriptions and ranges in lib/schema.de.json and lib/schema.en.json are generated from
+TotK Recomp (https://github.com/valentderah/totk-pc-recomp): runtime/cfg.c, runtime/ui/menu.cpp,
+runtime/ui_text.c, totk.ini.example and docs/settings.md. TotK Recomp is under the MIT License, see
+totk-pc-recomp-LICENSE.txt.
+
+The launcher contains no game files and no keys. It runs the port's own setup, which builds the game from the
+player's own dump. The Electron runtime and Chromium licenses ship next to the app (LICENSE.electron.txt,
+LICENSES.chromium.html).
+
+The map page uses the save reader, planner and marker data of Zelda Map Marker (renderer/map/). The TotK save format,
+flag lists and marker coordinates come from Marc Robledo's savegame-editors
+(https://github.com/marcrobledo/savegame-editors), MIT License, see savegame-editors-LICENSE.txt. Marker names and
+map layers come from objmap-totk by zeldamods (https://objmap-totk.zeldamods.org). The map picture is loaded from
+objmap-totk.zeldamods.org while the map page is open and its "Map picture" switch is on; it is not part of the
+launcher.
