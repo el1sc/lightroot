@@ -1,6 +1,8 @@
-# TotK Launcher
+# Lightroot
 
 A launcher for [TotK Recomp](https://github.com/valentderah/totk-pc-recomp), the native PC port of The Legend of Zelda: Tears of the Kingdom. It sits next to the port and uses the port's own files and setup tool, so it is not a fork. The interface is in English or German.
+
+Up to version 1.2.1 it was called TotK Launcher. Lightroot picks up the old settings on its first start.
 
 ![Home page](docs/screenshots/home.png)
 
@@ -33,18 +35,22 @@ A launcher for [TotK Recomp](https://github.com/valentderah/totk-pc-recomp), the
 
 The launcher contains no game files, no keys and no Nintendo artwork.
 
+## Download
+
+Get `Lightroot-<version>-portable.exe` from [Releases](../../releases/latest) and run it; there is nothing to install.
+
+The exe is not signed, so Windows SmartScreen warns on its first start ("More info", then "Run anyway"). It unpacks itself to the Temp folder every time, so it starts a few seconds slower than the unpacked build.
+
 ## Build from source
 
 ```powershell
 npm install
 npm start          # run the launcher
 npm test           # run the tests
-npm run dist       # dist\win-unpacked\TotK Launcher.exe and dist\TotK-Launcher-<version>-portable.exe
+npm run dist       # dist\win-unpacked\Lightroot.exe and dist\Lightroot-<version>-portable.exe
 ```
 
 If `npm start` says Electron failed to install (for example because install scripts are turned off), run `node node_modules/electron/install.js` once.
-
-The portable exe is not signed, so Windows SmartScreen warns on its first start ("More info", then "Run anyway"). It unpacks itself to the Temp folder every time, so it starts a few seconds slower than the unpacked build.
 
 ## Development notes
 

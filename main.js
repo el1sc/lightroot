@@ -25,7 +25,20 @@ let gpu = null;
 // ---- launcher config ----------------------------------------------------------------------------------------------
 
 function configPath() { return path.join(app.getPath('userData'), 'config.json'); }
+
+// Up to 1.2.1 the app was called "TotK Launcher" and kept its settings in that folder.
+// Copy them over once, so language and game folder survive the rename; the old folder stays.
+function adoptOldConfig() {
+  if (app.commandLine.hasSwitch('user-data-dir') || fs.existsSync(configPath())) return;
+  const old = path.join(app.getPath('appData'), 'TotK Launcher', 'config.json');
+  try {
+    fs.mkdirSync(path.dirname(configPath()), { recursive: true });
+    fs.copyFileSync(old, configPath(), fs.constants.COPYFILE_EXCL);
+  } catch { /* nothing to adopt */ }
+}
+
 function loadConfig() {
+  adoptOldConfig();
   try { config = JSON.parse(fs.readFileSync(configPath(), 'utf8')); } catch { config = {}; }
   if (!config.install || !install.isInstall(config.install)) {
     const recent = build.recentPaths().dest;
@@ -100,7 +113,7 @@ function createWindow() {
   win = new BrowserWindow({
     width: 1200, height: 780, minWidth: 1000, minHeight: 660,
     backgroundColor: '#0f1513',
-    title: 'TotK Launcher',
+    title: 'Lightroot',
     icon: path.join(__dirname, 'build', 'icon.png'),
     titleBarStyle: 'hidden',
     titleBarOverlay: { color: '#0f1513', symbolColor: '#8d968e', height: 38 },

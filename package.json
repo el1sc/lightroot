@@ -1,8 +1,8 @@
 {
-  "name": "totk-launcher",
-  "productName": "TotK Launcher",
-  "version": "1.2.1",
-  "description": "Launcher for TotK Recomp: play, every setting, mods, saves across game versions, map stamps, build and updates",
+  "name": "lightroot",
+  "productName": "Lightroot",
+  "version": "1.3.0",
+  "description": "Lightroot, a launcher for TotK Recomp: play, every setting, mods, saves across game versions, map stamps, build and updates",
   "main": "main.js",
   "private": true,
   "author": "eliyc",
@@ -17,8 +17,8 @@
     "electron-builder": "25.1.8"
   },
   "build": {
-    "appId": "eliyc.totk-launcher",
-    "productName": "TotK Launcher",
+    "appId": "eliyc.lightroot",
+    "productName": "Lightroot",
     "directories": {
       "output": "dist"
     },
@@ -39,7 +39,7 @@
       ]
     },
     "portable": {
-      "artifactName": "TotK-Launcher-${version}-portable.exe"
+      "artifactName": "Lightroot-${version}-portable.exe"
     },
     "extraFiles": [
       {

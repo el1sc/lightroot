@@ -184,7 +184,7 @@ function viewLang() {
     name, h('span', { class: 'play-note', text: note }));
   return h('div', { class: 'home' },
     h('div', { class: 'home-text' },
-      h('p', { class: 'home-kicker', text: 'TotK Launcher' }),
+      h('p', { class: 'home-kicker', text: 'Lightroot' }),
       h('h1', { class: 'home-title' }, h('span', { lang: 'de', text: 'Sprache' }), h('br'), h('span', { lang: 'en', text: 'Language' })),
       h('div', { class: 'lang-picks' },
         pick('de', 'Deutsch', 'Launcher und Einrichtung auf Deutsch'),

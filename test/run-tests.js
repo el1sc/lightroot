@@ -99,7 +99,7 @@ test('messages follow the language', () => {
 });
 
 test('setup search finds folders, nested folders and zips', () => {
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'totk-launcher-setup-'));
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'lightroot-setup-'));
   try {
     const mk = (dir, version) => {
       fs.mkdirSync(path.join(dir, 'python'), { recursive: true });
@@ -156,7 +156,7 @@ test('emulator sources find Eden', () => {
 test('import and restore on a copy', () => {
   const inst = install.guessInstall();
   if (!inst) return;
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'totk-launcher-test-'));
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'lightroot-test-'));
   try {
     const fake = path.join(tmp, 'Game');
     fs.mkdirSync(path.join(fake, 'profile', 'save-tx', 'work'), { recursive: true });
@@ -186,7 +186,7 @@ test('map stamps on a copy, and a commit still waiting in save-tx', () => {
   if (!inst) return;
   const T = require('../renderer/map/totk-save.js');
   const B = require('../renderer/map/botw-save.js');
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'totk-launcher-map-'));
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'lightroot-map-'));
   try {
     const fake = path.join(tmp, 'Game');
     fs.cpSync(path.join(inst, 'profile', 'save'), path.join(fake, 'profile', 'save'), { recursive: true });

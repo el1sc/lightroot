@@ -1,4 +1,4 @@
-TotK Launcher
+Lightroot (formerly TotK Launcher)
 
 The setting names, descriptions and ranges in lib/schema.de.json and lib/schema.en.json are generated from
 TotK Recomp (https://github.com/valentderah/totk-pc-recomp): runtime/cfg.c, runtime/ui/menu.cpp,
